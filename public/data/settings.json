@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "signature": "Made by Lyrio",
+  "collections": [
+    {
+      "id": "isekai-nota",
+      "name": "Isekai nota ≥ 7,5",
+      "filters": { "tags": ["Isekai"], "ratingMin": 7.5 }
+    },
+    {
+      "id": "maratona-12",
+      "name": "Maratona até 12 episódios",
+      "filters": { "episodeMax": 12 }
+    }
+  ]
+}

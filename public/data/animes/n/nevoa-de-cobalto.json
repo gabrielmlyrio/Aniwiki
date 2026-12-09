@@ -1,0 +1,49 @@
+{
+  "id": "nevoa-de-cobalto",
+  "title": "Névoa de Cobalto (exemplo)",
+  "originalTitle": null,
+  "alternativeTitles": [],
+  "year": 2025,
+  "cover": null,
+  "banner": null,
+  "genres": [
+    "Mistério"
+  ],
+  "tags": [],
+  "synopsis": "Registro fictício para demonstrar o AniWiki. Este não é um anime real.",
+  "studio": "Casa Norte",
+  "classification": null,
+  "releaseStatus": "airing",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "waiting",
+    "rating": null,
+    "favorite": false,
+    "currentSeason": 1,
+    "preferredPlatform": null,
+    "notes": "",
+    "dropReason": null,
+    "rewatchCount": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "updatedAt": null
+  },
+  "links": [],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": null,
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "example": true
+}

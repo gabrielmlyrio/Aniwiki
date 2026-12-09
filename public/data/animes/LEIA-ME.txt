@@ -1,0 +1,5 @@
+Cada anime é um arquivo JSON nesta pasta.
+A pasta da letra só organiza os arquivos. O índice public/data/catalog.json é gerado e não deve ser editado.
+Estes títulos são exemplos fictícios. Apague-os quando cadastrar os seus.
+Depois de salvar, rode npm start.
+Progresso oficial muda no arquivo e no commit. O rascunho do navegador não altera o JSON sozinho.

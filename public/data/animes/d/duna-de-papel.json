@@ -1,0 +1,128 @@
+{
+  "id": "duna-de-papel",
+  "title": "Duna de Papel (exemplo)",
+  "originalTitle": null,
+  "alternativeTitles": [],
+  "year": 2011,
+  "cover": null,
+  "banner": null,
+  "genres": [
+    "Aventura",
+    "Fantasia"
+  ],
+  "tags": [],
+  "synopsis": "Registro fictício para demonstrar o AniWiki. Este não é um anime real.",
+  "studio": "Ateliê Sul",
+  "classification": "Livre",
+  "releaseStatus": "finished",
+  "communityRating": {
+    "score": 9,
+    "source": null,
+    "updatedAt": "2026-01-15"
+  },
+  "personal": {
+    "status": "watching",
+    "rating": null,
+    "favorite": false,
+    "currentSeason": 2,
+    "preferredPlatform": null,
+    "notes": "",
+    "dropReason": null,
+    "rewatchCount": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "updatedAt": "2026-04-02"
+  },
+  "links": [],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": null,
+      "totalEpisodes": 25,
+      "watchedEpisodeNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-2",
+      "number": 2,
+      "type": "regular",
+      "title": null,
+      "totalEpisodes": 25,
+      "watchedEpisodeNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "links": [
+        {
+          "platform": "Lumen",
+          "url": "https://example.com/aniwiki/duna/t2",
+          "language": "ja",
+          "dubbed": false,
+          "subtitled": true,
+          "quality": "1080p",
+          "accessType": "assinatura",
+          "preferred": true
+        }
+      ],
+      "episodes": []
+    },
+    {
+      "id": "regular-3",
+      "number": 3,
+      "type": "regular",
+      "title": null,
+      "totalEpisodes": 25,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-4",
+      "number": 4,
+      "type": "regular",
+      "title": null,
+      "totalEpisodes": 25,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "example": true
+}

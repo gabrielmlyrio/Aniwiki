@@ -1,0 +1,28 @@
+<article class="card" data-testid="card" [attr.data-anime-id]="anime().id">
+  <button type="button" class="cover-button" (click)="open.emit(anime())" [attr.aria-label]="'Abrir ' + anime().title">
+    @if (anime().cover) {
+      <img class="cover-image" [src]="anime().cover" [alt]="'Capa de ' + anime().title" loading="lazy">
+    } @else {
+      <span class="cover" [style.background]="style()" role="img" [attr.aria-label]="'Sem capa cadastrada para ' + anime().title">{{ anime().letter }}</span>
+    }
+  </button>
+  <div class="card-body">
+    @if (anime().example) {
+      <p class="example-tag">Exemplo</p>
+    }
+    <button type="button" class="card-title" (click)="open.emit(anime())">{{ anime().title }}</button>
+    <p class="meta">{{ facts() }}</p>
+    <p class="card-status">
+      <span class="score">{{ score() }}</span>
+      <span>{{ status() }}</span>
+    </p>
+    @if (anime().personal.favorite) {
+      <p class="favorite-tag">Favorito</p>
+    }
+    @if (watch().url; as url) {
+      <a class="watch" data-testid="card-watch" [href]="url" target="_blank" rel="noopener noreferrer" (click)="$event.stopPropagation()">Onde assistir</a>
+    } @else {
+      <button type="button" class="watch" disabled>Indisponível</button>
+    }
+  </div>
+</article>

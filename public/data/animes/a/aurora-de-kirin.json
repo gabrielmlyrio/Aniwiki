@@ -1,0 +1,115 @@
+{
+  "id": "aurora-de-kirin",
+  "title": "Aurora de Kirin (exemplo)",
+  "originalTitle": "Kirin no Aurora",
+  "alternativeTitles": [
+    "Kirin Dawn"
+  ],
+  "year": 2022,
+  "cover": null,
+  "banner": null,
+  "genres": [
+    "Fantasia",
+    "Aventura"
+  ],
+  "tags": [],
+  "synopsis": "Registro fictício para demonstrar o AniWiki. Este não é um anime real.",
+  "studio": "Estúdio Lume",
+  "classification": "12",
+  "releaseStatus": "finished",
+  "communityRating": {
+    "score": 8.4,
+    "source": null,
+    "updatedAt": "2026-01-15"
+  },
+  "personal": {
+    "status": "watching",
+    "rating": 9,
+    "favorite": true,
+    "currentSeason": 1,
+    "preferredPlatform": "Lumen",
+    "notes": "Exemplo: episódios 1 e 2 assistidos.",
+    "dropReason": null,
+    "rewatchCount": 0,
+    "startedAt": "2026-01-10",
+    "completedAt": null,
+    "updatedAt": "2026-02-01"
+  },
+  "links": [
+    {
+      "platform": "Nuvem",
+      "url": "https://example.com/aniwiki/aurora",
+      "language": "ja",
+      "dubbed": false,
+      "subtitled": true,
+      "quality": "1080p",
+      "accessType": "assinatura",
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": null,
+      "totalEpisodes": 12,
+      "watchedEpisodeNumbers": [
+        1,
+        2
+      ],
+      "links": [
+        {
+          "platform": "Orbe",
+          "url": "https://example.com/aniwiki/aurora/t1",
+          "language": "ja",
+          "dubbed": false,
+          "subtitled": true,
+          "quality": "1080p",
+          "accessType": "assinatura",
+          "preferred": false
+        }
+      ],
+      "episodes": [
+        {
+          "id": "e3",
+          "number": 3,
+          "title": null,
+          "links": [
+            {
+              "platform": "Lumen",
+              "url": "https://example.com/aniwiki/aurora/t1e3",
+              "language": "ja",
+              "dubbed": false,
+              "subtitled": true,
+              "quality": "1080p",
+              "accessType": "assinatura",
+              "preferred": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regular-2",
+      "number": 2,
+      "type": "regular",
+      "title": null,
+      "totalEpisodes": 12,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "special-3",
+      "number": 3,
+      "type": "special",
+      "title": null,
+      "totalEpisodes": 1,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "example": true
+}

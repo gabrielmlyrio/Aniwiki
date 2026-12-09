@@ -1,0 +1,62 @@
+{
+  "id": "aco-e-cerejeira",
+  "title": "Aço e Cerejeira (exemplo)",
+  "originalTitle": null,
+  "alternativeTitles": [],
+  "year": 2019,
+  "cover": null,
+  "banner": null,
+  "genres": [
+    "Drama"
+  ],
+  "tags": [],
+  "synopsis": "Registro fictício para demonstrar o AniWiki. Este não é um anime real.",
+  "studio": "Casa Norte",
+  "classification": "14",
+  "releaseStatus": "finished",
+  "communityRating": {
+    "score": 7.1,
+    "source": null,
+    "updatedAt": "2026-01-15"
+  },
+  "personal": {
+    "status": "completed",
+    "rating": null,
+    "favorite": false,
+    "currentSeason": 1,
+    "preferredPlatform": null,
+    "notes": "",
+    "dropReason": null,
+    "rewatchCount": 0,
+    "startedAt": null,
+    "completedAt": "2024-08-01",
+    "updatedAt": null
+  },
+  "links": [],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": null,
+      "totalEpisodes": 12,
+      "watchedEpisodeNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "example": true
+}

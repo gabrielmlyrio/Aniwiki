@@ -1,0 +1,52 @@
+<a class="skip" href="#catalogo">Ir para o catálogo</a>
+<button type="button" class="menu-button" data-testid="menu" (click)="sidebarOpen.set(!sidebarOpen())">Menu</button>
+<div class="app">
+  <div class="body">
+    <aside class="sidebar" data-testid="sidebar" [class.open]="sidebarOpen()">
+      <a class="logo" routerLink="/" (click)="home()">Ani<span>Wiki</span></a>
+      <p class="signature">Made by Lyrio</p>
+      <input data-testid="search" type="search" aria-label="Pesquisar anime" placeholder="Pesquisar anime" [value]="filters().query" (input)="onSearch($event)">
+      <nav class="shortcuts-nav" aria-label="Atalhos">
+        <a routerLink="/" [class.active]="linkActive('home')" (click)="shortcut()">Início</a>
+        <a routerLink="/" [queryParams]="{ fav: '1' }" [class.active]="linkActive('favorites')" (click)="shortcut()">Favoritos</a>
+        <a routerLink="/" [queryParams]="watchingQuery()" [class.active]="linkActive('watching')" (click)="shortcut()">Assistindo</a>
+      </nav>
+      <p class="nav-label">Catálogo A–Z</p>
+      <div class="letters">
+        @for (letter of letters; track letter) {
+          <button
+            type="button"
+            [attr.data-testid]="letter === '#' ? 'letter-hash' : 'letter-' + letter"
+            [disabled]="navDisabled() || (counts().get(letter) ?? 0) === 0"
+            [attr.aria-current]="active() === letter ? 'true' : null"
+            [class.active]="active() === letter"
+            [attr.aria-label]="'Letra ' + letter + ', ' + (counts().get(letter) ?? 0) + ' animes'"
+            (click)="onLetter(letter)">
+            <span>{{ letter }}</span>
+            <span class="count">{{ counts().get(letter) }}</span>
+          </button>
+        }
+      </div>
+      <p class="version">{{ state().settings.version }}</p>
+    </aside>
+    <div class="main" id="catalogo" data-testid="catalog-scroll" tabindex="-1">
+      <router-outlet />
+    </div>
+  </div>
+  @if (featured(); as picked) {
+    <footer class="continue" [class.collapsed]="collapsed()">
+      <button type="button" (click)="toggleBar()">{{ collapsed() ? 'Expandir' : 'Recolher' }}</button>
+      @if (!collapsed()) {
+        <div class="continue-body">
+          <p class="kicker">Próximo episódio</p>
+          <p><strong>{{ picked.title }}</strong> · {{ featuredContinue()?.label }}</p>
+          @if (featuredContinue()?.url; as url) {
+            <a [href]="url" target="_blank" rel="noopener noreferrer">Assistir</a>
+          } @else {
+            <span>Sem link</span>
+          }
+        </div>
+      }
+    </footer>
+  }
+</div>

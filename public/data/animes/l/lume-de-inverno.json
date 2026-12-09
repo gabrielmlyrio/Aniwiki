@@ -1,0 +1,66 @@
+{
+  "id": "lume-de-inverno",
+  "title": "Lume de Inverno (exemplo)",
+  "originalTitle": null,
+  "alternativeTitles": [],
+  "year": 2024,
+  "cover": null,
+  "banner": null,
+  "genres": [
+    "Fantasia",
+    "Drama"
+  ],
+  "tags": [],
+  "synopsis": "Registro fictício para demonstrar o AniWiki. Este não é um anime real.",
+  "studio": "Estúdio Lume",
+  "classification": "12",
+  "releaseStatus": "finished",
+  "communityRating": {
+    "score": 9.2,
+    "source": null,
+    "updatedAt": "2026-01-15"
+  },
+  "personal": {
+    "status": "watching",
+    "rating": 9.5,
+    "favorite": true,
+    "currentSeason": 1,
+    "preferredPlatform": "Orbe",
+    "notes": "",
+    "dropReason": null,
+    "rewatchCount": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "updatedAt": "2026-06-01"
+  },
+  "links": [],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": null,
+      "totalEpisodes": 12,
+      "watchedEpisodeNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "links": [
+        {
+          "platform": "Orbe",
+          "url": "https://example.com/aniwiki/lume/t1",
+          "language": "ja",
+          "dubbed": false,
+          "subtitled": true,
+          "quality": "1080p",
+          "accessType": "assinatura",
+          "preferred": true
+        }
+      ],
+      "episodes": []
+    }
+  ],
+  "example": true
+}

@@ -1,0 +1,46 @@
+{
+  "id": "anime-exemplo",
+  "title": "Anime Exemplo (fictício)",
+  "originalTitle": null,
+  "alternativeTitles": [],
+  "year": 2024,
+  "cover": null,
+  "banner": null,
+  "genres": [
+    "Fantasia"
+  ],
+  "tags": [],
+  "synopsis": null,
+  "studio": null,
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "watching",
+    "rating": null,
+    "favorite": false,
+    "currentSeason": 1,
+    "preferredPlatform": null,
+    "notes": "",
+    "startedAt": null,
+    "completedAt": null,
+    "updatedAt": null
+  },
+  "links": [],
+  "seasons": [
+    {
+      "number": 1,
+      "type": "regular",
+      "totalEpisodes": 12,
+      "watchedEpisodeNumbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "episodes": []
+    }
+  ]
+}

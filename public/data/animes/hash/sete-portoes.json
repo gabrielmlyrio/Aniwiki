@@ -1,0 +1,67 @@
+{
+  "id": "sete-portoes",
+  "title": "7 Portões (exemplo)",
+  "originalTitle": null,
+  "alternativeTitles": [],
+  "year": 2016,
+  "cover": null,
+  "banner": null,
+  "genres": [
+    "Mistério",
+    "Ação"
+  ],
+  "tags": [],
+  "synopsis": "Registro fictício para demonstrar o AniWiki. Este não é um anime real.",
+  "studio": "Casa Norte",
+  "classification": null,
+  "releaseStatus": "finished",
+  "communityRating": {
+    "score": 7.2,
+    "source": null,
+    "updatedAt": "2026-01-15"
+  },
+  "personal": {
+    "status": "watching",
+    "rating": null,
+    "favorite": false,
+    "currentSeason": 1,
+    "preferredPlatform": null,
+    "notes": "",
+    "dropReason": null,
+    "rewatchCount": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "updatedAt": null
+  },
+  "links": [
+    {
+      "platform": "Orbe",
+      "url": "https://example.com/aniwiki/sete-portoes",
+      "language": "ja",
+      "dubbed": false,
+      "subtitled": true,
+      "quality": "1080p",
+      "accessType": "assinatura",
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": null,
+      "totalEpisodes": 12,
+      "watchedEpisodeNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "example": true
+}
