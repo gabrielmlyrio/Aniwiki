@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AniWiki</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/uploads/aniki_logo.png?v=3" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/uploads/aniki_logo.png?v=3" />
+    <link rel="shortcut icon" href="/uploads/aniki_logo.png?v=3" />
+    <link rel="apple-touch-icon" href="/uploads/aniki_logo.png?v=3" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <div class="mesh"></div>
+    <section id="toastStack" class="toast-stack" aria-live="polite" aria-atomic="true"></section>
+    <div class="page-shell">
+      <aside class="sidebar-shell">
+        <section class="sidebar-card brand-card">
+          <div class="brand-header">
+            <img class="brand-logo" src="/uploads/aniki_logo.png?v=3" alt="Logo AniWiki" />
+            <h1>AniWiki</h1>
+          </div>
+          <p>Transformando Animes em informação!</p>
+        </section>
+
+        <section class="sidebar-card" id="adminAuthCard">
+          <h3 class="section-title">Admin</h3>
+          <p id="adminStatusText" class="status">Modo público</p>
+          <div class="admin-auth-row">
+            <button id="adminLoginBtn" type="button">Login Admin</button>
+            <button id="adminLogoutBtn" type="button" class="danger hidden">Sair</button>
+          </div>
+          <div id="adminLoginPanel" class="hidden admin-login-panel">
+            <label for="adminUsernameInput">Usuário</label>
+            <input id="adminUsernameInput" type="text" autocomplete="username" />
+            <label for="adminPasswordInput">Senha</label>
+            <input id="adminPasswordInput" type="password" autocomplete="current-password" />
+            <button id="adminSubmitBtn" type="button" class="accent">Entrar</button>
+          </div>
+        </section>
+
+        <section class="sidebar-card">
+          <div class="webhook-control" id="webhookControl">
+            <button id="webhookToggleBtn" type="button" class="webhook-toggle webhook-offline">
+              <span id="webhookToggleText">Webhook desconectado</span>
+              <span class="webhook-dot"></span>
+            </button>
+            <div class="webhook-panel" id="webhookPanel">
+              <label for="deliveryMode">Modo de envio</label>
+              <select id="deliveryMode">
+                <option value="webhook">Webhook</option>
+                <option value="bot">Bot Discord</option>
+              </select>
+
+              <div id="webhookFields" class="webhook-input-wrap">
+                <label for="webhookUrl">Chave webhook do Discord</label>
+                <input
+                  id="webhookUrl"
+                  type="url"
+                  placeholder="https://discord.com/api/webhooks/..."
+                  autocomplete="off"
+                />
+              </div>
+
+              <div id="botFields" class="webhook-input-wrap hidden">
+                <label for="botToken">Token do bot</label>
+                <input id="botToken" type="password" placeholder="Cole o token do bot" autocomplete="off" />
+                <label for="botGuildId">ID do servidor</label>
+                <input id="botGuildId" type="text" placeholder="875963963538542652" autocomplete="off" />
+                <label for="botChannelId">ID do canal</label>
+                <input id="botChannelId" type="text" placeholder="1510365347847340072" autocomplete="off" />
+                <button id="botPowerBtn" type="button">Ligar bot</button>
+                <span id="botPresenceStatus" class="status">Presença: offline</span>
+              </div>
+
+              <button id="saveWebhookBtn" type="button">Salvar e testar</button>
+
+              <div class="webhook-delay">
+                <h3 class="webhook-delay-title">Tempo de Publicação</h3>
+              </div>
+
+              <div class="delay-grid webhook-delay">
+                <label class="delay-control" for="delayImageToText1Seconds">
+                  Imagem -> Informativo (Segundos)
+                  <div class="discord-stepper">
+                    <button type="button" class="discord-stepper-btn" data-step-target="delayImageToText1Seconds" data-step-direction="-1" aria-label="Diminuir tempo de Imagem para Informativo">-</button>
+                    <input id="delayImageToText1Seconds" type="number" min="0" max="15" value="5" />
+                    <button type="button" class="discord-stepper-btn" data-step-target="delayImageToText1Seconds" data-step-direction="1" aria-label="Aumentar tempo de Imagem para Informativo">+</button>
+                  </div>
+                </label>
+                <label class="delay-control" for="delayText1ToText2Seconds">
+                  Informativo -> Descritivo (Segundos)
+                  <div class="discord-stepper">
+                    <button type="button" class="discord-stepper-btn" data-step-target="delayText1ToText2Seconds" data-step-direction="-1" aria-label="Diminuir tempo de Informativo para Descritivo">-</button>
+                    <input id="delayText1ToText2Seconds" type="number" min="0" max="15" value="1" />
+                    <button type="button" class="discord-stepper-btn" data-step-target="delayText1ToText2Seconds" data-step-direction="1" aria-label="Aumentar tempo de Informativo para Descritivo">+</button>
+                  </div>
+                </label>
+                <label class="delay-control" for="delayText2ToSeparatorSeconds">
+                  Descritivo -> Separador (Segundos)
+                  <div class="discord-stepper">
+                    <button type="button" class="discord-stepper-btn" data-step-target="delayText2ToSeparatorSeconds" data-step-direction="-1" aria-label="Diminuir tempo de Descritivo para Separador">-</button>
+                    <input id="delayText2ToSeparatorSeconds" type="number" min="0" max="15" value="2" />
+                    <button type="button" class="discord-stepper-btn" data-step-target="delayText2ToSeparatorSeconds" data-step-direction="1" aria-label="Aumentar tempo de Descritivo para Separador">+</button>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="sidebar-card tabs-card">
+          <div class="tabs-bar sidebar-tabs">
+            <button type="button" class="tab-button" data-tab="catalog">AniWiki Catálogo</button>
+            <button type="button" class="tab-button is-active" data-tab="create">Criar Anime</button>
+            <button type="button" class="tab-button" data-tab="create-list" data-admin-only="1">Criar Animes em Lista</button>
+            <button type="button" class="tab-button" data-tab="create-chain" data-admin-only="1">Criar Animes Encadeados</button>
+            <button type="button" class="tab-button" data-tab="create-paste" data-admin-only="1">Colar Texto Pronto</button>
+            <button type="button" class="tab-button" data-tab="bot" data-admin-only="1">Manipulação do Bot</button>
+            <button type="button" class="tab-button" data-tab="saved" data-admin-only="1">Animes Salvos</button>
+          </div>
+        </section>
+      </aside>
+
+      <main class="app-shell">
+        <section class="content-shell">
+          <section class="actions">
+            <div id="createActions" class="action-group">
+              <button id="addAnimeBtn" class="accent" type="button">Adicionar Anime</button>
+              <button id="saveAllBtn" type="button">Salvar todos</button>
+              <button id="sendSelectedBtn" type="button">Enviar selecionados</button>
+            </div>
+            <div id="createListActions" class="action-group hidden">
+              <button id="addAnimeListBtn" class="accent" type="button">+ Adicionar</button>
+              <button id="toggleSelectAllListBtn" type="button">Selecionar todos</button>
+              <button id="autofillAllBtn" type="button">Auto preencher selecionados</button>
+              <button id="saveAllListBtn" type="button">Salvar todos</button>
+              <button id="sendSelectedListBtn" type="button">Enviar selecionados</button>
+            </div>
+            <div id="savedActions" class="action-group hidden">
+              <button id="reloadSavedBtn" type="button">Atualizar salvos</button>
+              <button id="sendSavedSelectedBtn" type="button">Enviar selecionados</button>
+              <button id="simulateSavedSelectedBtn" type="button">Simular selecionados</button>
+              <input id="scheduleRunAtInput" type="datetime-local" />
+              <button id="scheduleSavedSelectedBtn" type="button" class="accent">Agendar selecionados</button>
+              <button id="refreshScheduleJobsBtn" type="button">Ver agendamentos</button>
+            </div>
+            <div id="loadingIndicator" class="loading-indicator hidden" aria-live="polite">
+              <span class="loading-spinner" aria-hidden="true"></span>
+              <span id="loadingText">Carregando...</span>
+            </div>
+            <span id="statusText" class="status"></span>
+          </section>
+
+          <section id="sendProgress" class="send-progress hidden" aria-live="polite">
+            <div class="send-progress-meta">
+              <span id="sendProgressLabel">Pronto para enviar</span>
+            </div>
+            <div class="send-progress-track">
+              <div id="sendProgressFill" class="send-progress-fill"></div>
+            </div>
+          </section>
+
+          <section id="catalogTab" class="tab-panel">
+            <article class="chained-builder catalog-panel">
+              <h3>AniWiki Catálogo</h3>
+              <p>Filtre por tipo de anime e pela opinião de quem assistiu.</p>
+              <div class="catalog-filters-row">
+                <label for="catalogGenreFilter">
+                  Tipo (Gênero)
+                  <select id="catalogGenreFilter"></select>
+                </label>
+                <label for="catalogHeartsFilter">
+                  Opinião mínima
+                  <select id="catalogHeartsFilter">
+                    <option value="0">Todas</option>
+                    <option value="1">1 coração</option>
+                    <option value="2">2 corações</option>
+                    <option value="3">3 corações</option>
+                    <option value="4">4 corações</option>
+                    <option value="5">5 corações</option>
+                    <option value="6">6 corações</option>
+                    <option value="7">7 corações</option>
+                    <option value="8">8 corações</option>
+                    <option value="9">9 corações</option>
+                    <option value="10">10 corações</option>
+                  </select>
+                </label>
+                <button id="reloadCatalogBtn" type="button">Atualizar catálogo</button>
+              </div>
+              <div id="catalogList" class="saved-anime-list"></div>
+            </article>
+          </section>
+
+          <section id="createTab" class="tab-panel is-active">
+            <div id="animeList" class="anime-list"></div>
+          </section>
+
+          <section id="createListTab" class="tab-panel">
+            <div id="animeListBatch" class="anime-list"></div>
+          </section>
+
+          <section id="createChainTab" class="tab-panel">
+            <article class="chained-builder">
+              <h3>Criar Animes Encadeados</h3>
+              <p>Digite os animes separados por vírgula. Exemplo: Naruto, One Piece, Baki</p>
+              <label for="chainedTitlesInput">
+                Lista de títulos
+                <textarea id="chainedTitlesInput" rows="5" placeholder="Naruto, One Piece, Baki"></textarea>
+              </label>
+              <button id="generateChainBtn" type="button" class="accent">Gerar e preencher lista</button>
+            </article>
+          </section>
+
+          <section id="createPasteTab" class="tab-panel">
+            <article class="chained-builder">
+              <h3>Colar Texto Pronto</h3>
+              <p>Cole os blocos no formato markdown/cs/diff e gere os cards preenchidos automaticamente.</p>
+              <div class="paste-import-row">
+                <input id="importChannelIdInput" type="text" placeholder="ID do canal Discord (ex: 875963963538542655)" />
+                <button id="importChannelTextBtn" type="button">Importar texto do canal</button>
+              </div>
+              <label for="readyTextInput">
+                Blocos prontos
+                <textarea id="readyTextInput" rows="14" placeholder="[ 71 ]( Nome do Anime )\n# História: ⭐⭐⭐⭐\n..."></textarea>
+              </label>
+              <button id="parseReadyTextBtn" type="button" class="accent">Converter em lista preenchida</button>
+            </article>
+          </section>
+
+          <section id="botTab" class="tab-panel">
+            <article class="chained-builder bot-management-card">
+              <h3>Manipulação do Bot</h3>
+              <p>As ações abaixo estão separadas por responsabilidade para evitar operações indevidas.</p>
+
+              <section class="bot-management-section">
+                <h4>Bot Discord</h4>
+                <p>Ações que afetam somente o canal do Discord informado manualmente.</p>
+                <label for="botManageChannelIdInput">
+                  Canal alvo do bot
+                  <input id="botManageChannelIdInput" type="text" placeholder="875963963538542655" autocomplete="off" />
+                </label>
+                <div class="bot-management-actions">
+                  <button id="botManageUseConfigChannelBtn" type="button">Usar canal configurado</button>
+                  <button id="botManageTestChannelBtn" type="button">Testar acesso ao canal</button>
+                  <button id="botManageClearChannelBtn" type="button" class="danger">Limpar canal informado</button>
+                </div>
+              </section>
+
+              <section class="bot-management-section">
+                <h4>Clonar servidor</h4>
+                <p>Cria no servidor novo as mesmas categorias e os mesmos nomes de canal. Não copia mensagens.</p>
+                <label for="cloneSourceGuildIdInput">
+                  Servidor atual
+                  <input id="cloneSourceGuildIdInput" type="text" placeholder="ID do servidor de origem" autocomplete="off" />
+                </label>
+                <label for="cloneTargetGuildIdInput">
+                  Servidor novo
+                  <input id="cloneTargetGuildIdInput" type="text" placeholder="ID do servidor de destino" autocomplete="off" />
+                </label>
+                <div class="bot-management-actions">
+                  <button id="cloneUseConfigGuildBtn" type="button">Usar servidor configurado</button>
+                  <button id="cloneInviteBotBtn" type="button">Convidar o bot</button>
+                  <button id="cloneChannelsBtn" type="button" class="accent">Clonar canais</button>
+                </div>
+              </section>
+
+              <section class="bot-management-section">
+                <h4>Sistema</h4>
+                <p>Ações administrativas da base local do sistema.</p>
+                <div class="bot-management-actions">
+                  <button id="botManageClearDatabaseBtn" type="button" class="danger">Limpar base do sistema</button>
+                </div>
+              </section>
+
+              <p class="bot-management-note">A limpeza de canal apaga mensagens no Discord. A limpeza de base remove animes e agendamentos locais. Clonar canais só cria a estrutura no servidor novo: o bot precisa estar nos dois servidores, com permissão de gerenciar canais no destino.</p>
+            </article>
+          </section>
+
+          <section id="savedTab" class="tab-panel">
+            <article class="chained-builder">
+              <h3>Publicações por Servidor</h3>
+              <p>Clique no banner do servidor para ver tudo que já foi publicado.</p>
+              <div id="publicationServersBoard" class="saved-anime-list"></div>
+            </article>
+            <div id="savedAnimeList" class="saved-anime-list"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <template id="animeCardTemplate">
+      <article class="anime-card-shell">
+        <div class="message-counter message-counter-side" data-role="messageCounter"></div>
+        <details class="anime-card" open>
+          <summary>
+            <label class="select-wrap">
+              <input type="checkbox" data-role="select" />
+            </label>
+            <span data-role="summary">[ 0 ]</span>
+            <div class="summary-inline-title hidden" data-role="summaryTitleWrap">
+              <input data-role="summaryTitleInput" type="text" placeholder="Nome do anime" />
+            </div>
+            <span data-role="savedInfo" class="saved-info"></span>
+            <button type="button" class="summary-toggle-btn hidden" data-role="summaryToggle" aria-label="Expandir anime">▾</button>
+          </summary>
+
+          <div class="card-body">
+          <div class="grid three-col">
+            <label>
+              Número
+              <input data-field="number" type="number" min="1" readonly />
+            </label>
+            <label class="title-field">
+              Título
+              <div class="title-row">
+                <input data-field="title" type="text" placeholder="KONOSUBA" required />
+                <button type="button" data-action="autofill" class="accent">Auto preencher</button>
+                <button type="button" data-action="autofill-image">Imagem por nome</button>
+              </div>
+            </label>
+            <label>
+              Status
+              <input data-role="savedStatus" type="text" readonly />
+            </label>
+          </div>
+
+          <div class="grid two-col">
+            <div class="file-upload-wrap">
+              <span>Imagem Banner</span>
+              <input data-field="image_file" type="file" accept="image/*" class="hidden-file-input" />
+              <div class="file-upload-row">
+                <button type="button" data-action="pick-image" class="attach-button">+ Anexar</button>
+                <span data-role="selectedFileName" class="selected-file-name">Nenhum arquivo</span>
+              </div>
+            </div>
+            <div class="image-preview-wrap">
+              <span>Pré-visualização</span>
+              <img data-role="imagePreview" alt="Prévia da capa" />
+            </div>
+          </div>
+
+          <div class="grid four-col">
+            <label>
+              História
+              <select data-field="history_rating" required></select>
+            </label>
+            <label>
+              Animação
+              <select data-field="animation_rating" required></select>
+            </label>
+            <label>
+              Trilha Sonora
+              <select data-field="soundtrack_rating" required></select>
+            </label>
+            <label>
+              AniWiki Rank
+              <select data-field="opinion_rating" required></select>
+            </label>
+          </div>
+
+          <div class="grid two-col">
+            <label>
+              Gênero
+              <select data-field="genre" required></select>
+            </label>
+            <label>
+              Classificação
+              <select data-field="classification" required></select>
+            </label>
+          </div>
+
+          <div class="dynamic-group" data-required-group="release_dates">
+            <div class="dynamic-header">
+              <span>Datas de lançamento por temporada</span>
+              <button type="button" data-action="add-release-date">+</button>
+            </div>
+            <div data-role="releaseDatesContainer" class="dynamic-list"></div>
+          </div>
+
+          <div class="grid three-col">
+            <label>
+              Aprovação Google
+              <input data-field="google_approval" type="text" placeholder="97% Aprovam este Anime" required />
+            </label>
+            <label>
+              Studio
+              <input data-field="studio" type="text" list="studioOptions" required />
+            </label>
+            <label>
+              Escrito por
+              <input data-field="writer" type="text" required />
+            </label>
+          </div>
+
+          <div class="grid three-col">
+            <label>
+              Áudio
+              <select data-field="audio" required></select>
+            </label>
+            <label>
+              Língua
+              <select data-field="language" required></select>
+            </label>
+            <label>
+              Legenda
+              <select data-field="subtitle" required></select>
+            </label>
+          </div>
+
+          <div class="grid three-col">
+            <label>
+              Número de temporadas
+              <input data-field="seasons" type="text" inputmode="numeric" readonly />
+            </label>
+            <label>
+              Número de episódios
+              <input data-field="episodes" type="text" inputmode="numeric" readonly />
+            </label>
+            <div></div>
+          </div>
+
+          <div class="dynamic-group" data-required-group="updates">
+            <div class="dynamic-header">
+              <span>Atualizações</span>
+              <button type="button" data-action="add-update">+</button>
+            </div>
+            <div data-role="updatesContainer" class="dynamic-list"></div>
+          </div>
+
+          <label>
+            Sinopse
+            <textarea data-field="synopsis" rows="4" required></textarea>
+          </label>
+
+          <div class="dynamic-group" data-required-group="links">
+            <div class="dynamic-header">
+              <span>Links para assistir</span>
+              <button type="button" data-action="add-link">+</button>
+            </div>
+            <div data-role="linksContainer" class="dynamic-list"></div>
+          </div>
+
+          <div class="card-actions">
+            <button type="button" data-action="send">Salvar</button>
+            <button type="button" data-action="duplicate">Duplicar</button>
+            <button type="button" data-action="delete" class="danger">Excluir</button>
+          </div>
+          </div>
+        </details>
+      </article>
+    </template>
+
+    <datalist id="studioOptions"></datalist>
+
+    <template id="savedCardTemplate">
+      <article class="saved-card">
+        <div class="saved-card-header">
+          <label class="select-wrap">
+            <input type="checkbox" data-role="selectSaved" />
+          </label>
+          <h3 data-role="savedTitle">[ 0 ] Anime</h3>
+        </div>
+        <div class="saved-card-body">
+          <img data-role="savedImage" alt="Capa do anime" />
+          <div class="saved-meta">
+            <p><strong>ID:</strong> <span data-role="savedId"></span></p>
+            <p><strong>Atualizado:</strong> <span data-role="savedDate"></span></p>
+            <p><strong>Gênero:</strong> <span data-role="savedGenre"></span></p>
+            <p><strong>Classificação:</strong> <span data-role="savedClass"></span></p>
+            <p><strong>Publicação:</strong> <span data-role="savedPublished">Não publicado</span></p>
+            <p><strong>Tempo publicado:</strong> <span data-role="savedPublishedAge">-</span></p>
+          </div>
+        </div>
+        <div class="saved-actions">
+          <button type="button" data-action="edit-saved">Editar</button>
+          <button type="button" data-action="simulate-saved">Simular</button>
+          <button type="button" data-action="send-saved" class="accent">Publicar</button>
+          <button type="button" data-action="refresh-publication">Atualizar publicação</button>
+          <button type="button" data-action="delete-publication" class="danger">Excluir publicação</button>
+          <button type="button" data-action="delete-saved" class="danger">Excluir</button>
+        </div>
+      </article>
+    </template>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>
