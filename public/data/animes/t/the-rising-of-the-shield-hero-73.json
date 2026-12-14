@@ -1,0 +1,127 @@
+{
+  "id": "the-rising-of-the-shield-hero-73",
+  "title": "The Rising of the Shield Hero",
+  "year": 2019,
+  "cover": "assets/imported/the-rising-of-the-shield-hero-73.jpg",
+  "banner": "assets/imported/the-rising-of-the-shield-hero-73.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "Naofumi Iwatani, um adolescente japonês, foi invocado por magos de um reino de um mundo paralelo junto com outros três rapazes para se tornarem heróis do mundo. Cada um dos heróis foram equipados com seu próprio equipamento lendário quando invocados.",
+  "studio": "Kinema Citrus",
+  "classification": "+16",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:23:35+00:00"
+  },
+  "links": [
+    {
+      "platform": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/pt-br/the-rising-of-the-shield-hero",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/tate-no-yuusha-no-nariagari-online-4/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animefire.net",
+      "url": "https://animefire.net/animes/tate-no-yuusha-no-nariagari-todos-os-episodios",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "anitube.site",
+      "url": "https://www.anitube.site/891043/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonlinebr.co",
+      "url": "https://animesonlinebr.co/legendados/51498",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonehd.xyz",
+      "url": "https://animesonehd.xyz/4996/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 27,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 73,
+    "rank": 11,
+    "history": 4,
+    "animation": 5,
+    "soundtrack": 4,
+    "writer": "Aneko Yusagi",
+    "googleApproval": "71%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "SEM ATUALIZAÇÃO"
+    ],
+    "releaseDates": [
+      {
+        "date": "21/08/2019",
+        "episodes": "27",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "27"
+  }
+}

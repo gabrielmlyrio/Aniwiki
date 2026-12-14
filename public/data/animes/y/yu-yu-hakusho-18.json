@@ -1,0 +1,107 @@
+{
+  "id": "yu-yu-hakusho-18",
+  "title": "Yu Yu Hakusho",
+  "year": 1992,
+  "cover": "assets/imported/yu-yu-hakusho-18.jpg",
+  "banner": "assets/imported/yu-yu-hakusho-18.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "Yu Yu Hakusho segue a história de Yusuke Urameshi, um delinquente que, num ato incaracterístico de altruísmo, é atropelado por um carro e morto em uma tentativa de salvar um garotinho, empurrando-o para fora do caminho. ... Yusuke sucede com a ajuda de seus amigos Keiko Yukimura e Kazuma Kuwabara.",
+  "studio": "Sunrise",
+  "classification": "+12",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:12:48+00:00"
+  },
+  "links": [
+    {
+      "platform": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/pt-br/yu-yu-hakusho",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonline.cc",
+      "url": "https://animesonline.cc/anime/yu-yu-hakusho/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/assistir-yu-yu-hakusho/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "goyabu.org",
+      "url": "https://goyabu.org/animes/yu-yu-hakusho-dublado-dublado",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 112,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 18,
+    "rank": 8,
+    "history": 4,
+    "animation": 4,
+    "soundtrack": 3,
+    "writer": "Yoshihiro Togashi",
+    "googleApproval": "85%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "SEM ATUALIZAÇÃO"
+    ],
+    "releaseDates": [
+      {
+        "date": "10/10/1992",
+        "episodes": "112",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "112"
+  }
+}

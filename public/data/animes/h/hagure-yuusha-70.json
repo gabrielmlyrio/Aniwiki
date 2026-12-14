@@ -1,0 +1,127 @@
+{
+  "id": "hagure-yuusha-70",
+  "title": "Hagure Yuusha",
+  "year": 2012,
+  "cover": "assets/imported/hagure-yuusha-70.jpg",
+  "banner": "assets/imported/hagure-yuusha-70.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "Desde a descoberta da Síndrome de Samon, há 30 anos, milhares de jovens viajaram para mundos de fantasia, e os poucos repatriados conseguiram manter as habilidades especiais que adquiriram nesses universos paralelos. Akatsuki Ousawa, conhecido como o “Herói Rogue”, descarta sua vida pacífica no mundo de fantasia Alayzard para enfrentar novos desafios ao retornar à Terra. Ele volta com Miu, a filha do Rei Demônio que ele derrotou, e agora é forçado a esconder sua verdadeira identidade fazendo-a se passar por sua irmã mais nova. Os dois logo se juntam à Babel, uma escola especial projetada para aqueles que adquiriram habilidades especiais e poderes mágicos em sua jornada a um mundo de fantasia. Aparentemente, Babel foi fundada para treinar jovens viajantes interdimensionais e “guiá-los para o caminho certo para o bem da humanidade e de si mesmos”, mas seu verdadeiro propósito permanece obscuro para os pseudo-irmãos. Será que Akatsuki e Miu serão capazes de superar o hostil e poderoso conselho estudantil e descobrir as forças em jogo nos bastidores? Escrito por MAL Rewrite",
+  "studio": "Arms",
+  "classification": "+16",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:23:00+00:00"
+  },
+  "links": [
+    {
+      "platform": "animesonline.cc",
+      "url": "https://animesonline.cc/anime/hagure-yuusha-no-estetica/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesbr.biz",
+      "url": "https://animesbr.biz/anime/hagure-yuusha-no-estetica/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animefire.net",
+      "url": "https://animefire.net/animes/hagure-yuusha-no-aesthetica-todos-os-episodios",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "anitube.site",
+      "url": "https://www.anitube.site/55620/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonehd.xyz",
+      "url": "https://animesonehd.xyz/36881/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/assistir-hagure-yuusha-no-estetica/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 18,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 70,
+    "rank": 8,
+    "history": 4,
+    "animation": 4,
+    "soundtrack": 3,
+    "writer": "Tetsuto Uesu",
+    "googleApproval": "67%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "SEM ATUALIZAÇÃO"
+    ],
+    "releaseDates": [
+      {
+        "date": "06/07/2012",
+        "episodes": "18",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "18"
+  }
+}

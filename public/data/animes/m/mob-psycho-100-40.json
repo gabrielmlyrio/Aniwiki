@@ -1,0 +1,127 @@
+{
+  "id": "mob-psycho-100-40",
+  "title": "Mob Psycho 100",
+  "year": 2016,
+  "cover": "assets/imported/mob-psycho-100-40.jpg",
+  "banner": "assets/imported/mob-psycho-100-40.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "A história desenrola-se à volta de “Mob”, um jovem que explodirá se a sua capacidade emocional chegar aos 100%. ... Ele contém os seus poderes psíquicos para que possa viver normalmente, porém se o seu nível emocional chegar a 100%, sua emoção mais dominante no instante irá sobrecarregar o seu corpo inteiro.",
+  "studio": "Bones",
+  "classification": "+16",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:17:08+00:00"
+  },
+  "links": [
+    {
+      "platform": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/pt-br/mob-psycho-100",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "goyabu.org",
+      "url": "https://goyabu.org/animes/mob-psycho-100-dublado-dublado",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/assistir-mob-psycho-100-1/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesrubro.net",
+      "url": "https://animesrubro.net/anime/mob-psycho-100-dublado/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesup.biz",
+      "url": "https://animesup.biz/temporadas/mob-psycho-100-temporada-1-dublado/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "anitube.site",
+      "url": "https://www.anitube.site/884199/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 24,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 40,
+    "rank": 11,
+    "history": 5,
+    "animation": 5,
+    "soundtrack": 4,
+    "writer": "One (Yusuke Murata)",
+    "googleApproval": "85%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "SEM ATUALIZAÇÃO"
+    ],
+    "releaseDates": [
+      {
+        "date": "12/07/2016",
+        "episodes": "24",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "24"
+  }
+}

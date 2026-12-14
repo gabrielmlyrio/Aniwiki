@@ -1,0 +1,127 @@
+{
+  "id": "hataraku-maou-sama-36",
+  "title": "Hataraku Maou Sama",
+  "year": 2011,
+  "cover": "assets/imported/hataraku-maou-sama-36.jpg",
+  "banner": "assets/imported/hataraku-maou-sama-36.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "O Rei Demônio Satan estava a apenas um passo para a conquista do mundo mágico Ente Isla, mas acabou sendo derrotado pela heroína Emilia Justina e forçado a ir para outro mundo: A Terra dos tempos atuais. Pela falta de magia nesse mundo, Satã e seu fiel escudeiro Alsiel assumem formas humanas.",
+  "studio": "White Fox",
+  "classification": "+14",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:16:19+00:00"
+  },
+  "links": [
+    {
+      "platform": "anitube.site",
+      "url": "https://www.anitube.site/54455/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonline.cc",
+      "url": "https://animesonline.cc/anime/hataraku-maou-sama/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/assistir-hataraku-maou-sama/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesbr.biz",
+      "url": "https://animesbr.biz/anime/hataraku-maou-sama/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animefire.net",
+      "url": "https://animefire.net/animes/hataraku-maou-sama-todos-os-episodios",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonline.org",
+      "url": "https://animesonline.org/animes/hataraku-maou-sama/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 13,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 36,
+    "rank": 6,
+    "history": 3,
+    "animation": 4,
+    "soundtrack": 3,
+    "writer": "Satoshi Wagahara",
+    "googleApproval": "77%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "2ª temporada de \"Hataraku Maou Sama\" Confirmada e Sairá em Produção Ainda em 2022."
+    ],
+    "releaseDates": [
+      {
+        "date": "21/02/2011",
+        "episodes": "13",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "13"
+  }
+}

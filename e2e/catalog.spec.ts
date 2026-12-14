@@ -1,7 +1,17 @@
 import { expect, test } from '@playwright/test';
+import { readdir, readFile } from 'node:fs/promises';
+import path from 'node:path';
+
+let fixture: unknown[];
+test.beforeAll(async () => {
+  const root = path.resolve('examples/catalog-original');
+  const files = (await readdir(root, { recursive: true })).filter(file => file.endsWith('.json'));
+  fixture = await Promise.all(files.map(async file => JSON.parse(await readFile(path.join(root, file), 'utf8'))));
+});
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('/');
+  await page.route('**/data/catalog.json', route => route.fulfill({ json: { generated: true, animes: fixture } }));
+  await page.goto('/legacy');
   await expect(page.getByTestId('example-banner')).toBeVisible();
 });
 
@@ -37,6 +47,9 @@ test('rolagem troca a letra ativa', async ({ page }) => {
 });
 
 test('combina filtros, rejeita intervalo invertido e limpa', async ({ page }) => {
+  await page.getByTestId('toggle-filters').click();
+  await page.locator('summary').filter({ hasText: /^Ano$/ }).click();
+  await page.locator('summary').filter({ hasText: /^Epis\u00f3dios$/ }).click();
   await page.getByTestId('year-min').fill('2018');
   await page.getByTestId('year-max').fill('2024');
   await page.getByTestId('episode-min').fill('12');
@@ -133,4 +146,21 @@ test('teclado, mobile e tela larga', async ({ page }) => {
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1);
     expect(overflow).toBe(false);
   }
+});
+
+
+test('filtros ficam recolhidos e etiquetas podem ser removidas', async ({ page }) => {
+  await expect(page.locator('#filter-panel')).toBeHidden();
+  await page.getByTestId('toggle-filters').click();
+  await page.locator('summary').filter({ hasText: /^G\u00eaneros$/ }).click();
+  await page.getByLabel('Aventura', { exact: true }).check();
+  await expect(page.getByRole('button', { name: 'Remover filtro G\u00eanero: Aventura', exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Concluir', exact: true }).click();
+  await expect(page.locator('#filter-panel')).toBeHidden();
+  await page.getByRole('button', { name: 'Remover filtro G\u00eanero: Aventura', exact: true }).click();
+  await expect(page.getByTestId('result-count')).toHaveText('26 animes');
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.getByTestId('toggle-filters').click();
+  await expect(page.locator('#filter-panel')).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
 });

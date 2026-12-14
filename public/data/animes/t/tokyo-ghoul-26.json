@@ -1,0 +1,127 @@
+{
+  "id": "tokyo-ghoul-26",
+  "title": "Tokyo Ghoul",
+  "year": 2014,
+  "cover": "assets/imported/tokyo-ghoul-26.jpg",
+  "banner": "assets/imported/tokyo-ghoul-26.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "Ken Kaneki tenta se proteger no Café Anteiku e se aproximar dos ghouls ao seu redor. Quando o Shu Tsukiyama decide saborear sua carne, porém, todo seu treinamento é posto à prova.",
+  "studio": "Pierrot",
+  "classification": "+16",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:14:22+00:00"
+  },
+  "links": [
+    {
+      "platform": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/pt-br/tokyo-ghoul",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/assistir-tokyo-ghoul-online-3/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "anitube.site",
+      "url": "https://www.anitube.site/12463/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonehd.xyz",
+      "url": "https://animesonehd.xyz/231/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonlinebr.co",
+      "url": "https://animesonlinebr.co/legendados/399",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "aniclube.app",
+      "url": "https://aniclube.app/animes-dublados/53570",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 24,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 26,
+    "rank": 8,
+    "history": 4,
+    "animation": 4,
+    "soundtrack": 3,
+    "writer": "Sui Ishida",
+    "googleApproval": "70%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "SEM ATUALIZAÇÃO"
+    ],
+    "releaseDates": [
+      {
+        "date": "04/07/2014",
+        "episodes": "24",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "24"
+  }
+}

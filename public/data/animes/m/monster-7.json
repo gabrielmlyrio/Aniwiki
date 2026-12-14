@@ -1,0 +1,107 @@
+{
+  "id": "monster-7",
+  "title": "Monster",
+  "year": 2024,
+  "cover": "assets/imported/monster-7.jpg",
+  "banner": "assets/imported/monster-7.jpg",
+  "genres": [
+    "Seinen"
+  ],
+  "tags": [],
+  "synopsis": "A trama gira em torno de Kenzo Tenma, um cirurgião japonês que vive na Alemanha cuja vida é abalada após se ver no caminho de Johan Liebert, um de seus ex-pacientes, que se revela um serial-killer psicótico.",
+  "studio": "MadHouse",
+  "classification": "+18",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:10:39+00:00"
+  },
+  "links": [
+    {
+      "platform": "animefire.net",
+      "url": "https://animefire.net/animes/monster-todos-os-episodios",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/monster-online/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonline.org",
+      "url": "https://animesonline.org/animes/monster/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "anitube.site",
+      "url": "https://www.anitube.site/38786/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 12,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 7,
+    "rank": 8,
+    "history": 5,
+    "animation": 4,
+    "soundtrack": 3,
+    "writer": "Naoki Urasawa",
+    "googleApproval": "65%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "SEM ATUALIZAÇÃO"
+    ],
+    "releaseDates": [
+      {
+        "date": "05/04/2024",
+        "episodes": "12",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "12"
+  }
+}

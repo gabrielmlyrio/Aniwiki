@@ -1,0 +1,127 @@
+{
+  "id": "sword-art-online-22",
+  "title": "Sword Art Online",
+  "year": 2012,
+  "cover": "assets/imported/sword-art-online-22.jpg",
+  "banner": "assets/imported/sword-art-online-22.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "Em 2022, um jogo de realidade virtual chamado Sword Art Online acaba de ser lançado. Entre os jogadores está Kirito, um jovem que acredita ser capaz de zerá-lo sozinho. O único problema é muitos dos participantes não conseguiram sair do game, já que precisam vencer todas as fases do jogo.",
+  "studio": "A-1 Pictures",
+  "classification": "+14",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:13:34+00:00"
+  },
+  "links": [
+    {
+      "platform": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/pt-br/sword-art-online",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/assistir-sword-art-online-2/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesgratis.net",
+      "url": "https://animesgratis.net/sword-art/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonehd.xyz",
+      "url": "https://animesonehd.xyz/7539/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "netflix.com",
+      "url": "https://www.netflix.com/title/70302573",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "anitube.site",
+      "url": "https://www.anitube.site/3048/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 73,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 22,
+    "rank": 11,
+    "history": 5,
+    "animation": 5,
+    "soundtrack": 5,
+    "writer": "Reki Kawahara",
+    "googleApproval": "75%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "SEM ATUALIZAÇÃO"
+    ],
+    "releaseDates": [
+      {
+        "date": "07/07/2012",
+        "episodes": "73",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "73"
+  }
+}

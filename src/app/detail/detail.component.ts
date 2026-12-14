@@ -65,7 +65,7 @@ export class DetailComponent implements OnInit {
 
   protected back() {
     this.view.restore = true;
-    void this.router.navigate(['/'], { queryParams: this.route.snapshot.queryParams });
+    void this.router.navigate(['/legacy'], { queryParams: this.route.snapshot.queryParams });
   }
 
   protected toggle(anime: Anime, seasonNumber: number, episode: number) {

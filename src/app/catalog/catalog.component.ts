@@ -60,6 +60,34 @@ export class CatalogComponent implements OnInit, AfterViewInit, AfterViewChecked
 
   protected readonly letters = LETTERS;
   protected readonly filters = signal<CatalogFilters>(defaultFilters());
+  protected readonly filtersOpen = signal(false);
+  protected readonly activeChips = computed(() => {
+    const f = this.filters();
+    const chips: { label: string; patch: Partial<CatalogFilters> }[] = [];
+    if (f.query) chips.push({ label: `Busca: ${f.query}`, patch: { query: '' } });
+    if (f.favorite) chips.push({ label: 'Favoritos', patch: { favorite: false } });
+    const ranges = [
+      ['Ano', 'yearMin', 'yearMax'], ['Episódios', 'episodeMin', 'episodeMax'],
+      ['Temporadas', 'seasonMin', 'seasonMax'], ['Nota geral', 'ratingMin', 'ratingMax'],
+      ['Nota pessoal', 'personalRatingMin', 'personalRatingMax'],
+    ] as const;
+    for (const [label, min, max] of ranges) {
+      if (f[min] !== null || f[max] !== null) {
+        chips.push({ label: `${label}: ${f[min] ?? 'qualquer'} – ${f[max] ?? 'sem limite'}`, patch: { [min]: null, [max]: null } });
+      }
+    }
+    const lists = [
+      ['Gênero', 'genres'], ['Tag', 'tags'], ['Status', 'personalStatuses'],
+      ['Plataforma', 'platforms'], ['Estúdio', 'studios'],
+      ['Idioma', 'languages'], ['Lançamento', 'releaseStatuses'],
+    ] as const;
+    for (const [label, key] of lists) {
+      for (const value of f[key]) {
+        chips.push({ label: `${label}: ${key === 'personalStatuses' ? this.statusLabel(value) : value}`, patch: { [key]: f[key].filter(item => item !== value) } });
+      }
+    }
+    return chips;
+  });
   protected readonly visibleCount = signal(BATCH);
   protected readonly state = this.catalog.state;
   protected readonly countLabel = countLabel;
@@ -94,6 +122,7 @@ export class CatalogComponent implements OnInit, AfterViewInit, AfterViewChecked
     return anime ? continueState(anime) : null;
   });
   protected readonly examplesOnly = computed(() => this.animes().length > 0 && this.animes().every(anime => anime.example));
+  protected readonly importedLibrary = computed(() => this.animes().some(anime => !!anime.imported));
   protected readonly genreOptions = computed(() => uniqueSorted(this.animes().flatMap(anime => anime.genres)));
   protected readonly tagOptions = computed(() => uniqueSorted(this.animes().flatMap(anime => anime.tags)));
   protected readonly platformOptions = computed(() => uniqueSorted(this.animes().flatMap(anime => anime.platforms)));
@@ -260,12 +289,16 @@ export class CatalogComponent implements OnInit, AfterViewInit, AfterViewChecked
 
   protected applyCollection(collection: SmartCollection) {
     this.view.restore = false;
-    void this.router.navigate(['/'], { queryParams: filtersToParams(applyPreset(collection.filters)) });
+    void this.router.navigate(['/legacy'], { queryParams: filtersToParams(applyPreset(collection.filters)) });
   }
 
   protected clear() {
     this.view.restore = false;
-    void this.router.navigate(['/']);
+    void this.router.navigate(['/legacy']);
+  }
+
+  protected removeChip(patch: Partial<CatalogFilters>) {
+    this.commit(patch);
   }
 
   protected statusLabel(status: string) {

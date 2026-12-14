@@ -1,0 +1,77 @@
+{
+  "id": "record-of-lixo-ragnarok-45",
+  "title": "Record of Lixo Ragnarok",
+  "year": 2021,
+  "cover": "assets/imported/record-of-lixo-ragnarok-45.jpg",
+  "banner": "assets/imported/record-of-lixo-ragnarok-45.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "Um torneio de lutas entre humanos e divindades da mitologia e teologia. “Antes de erradicar a humanidade do mundo, os deuses dão às pessoas uma última chance de provar que são dignos de sobreviver.",
+  "studio": "Graphinica",
+  "classification": "+16",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:18:06+00:00"
+  },
+  "links": [
+    {
+      "platform": "netflix.com",
+      "url": "https://www.netflix.com/search?q=rec&jbv=81281579",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 12,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 45,
+    "rank": 5,
+    "history": 3,
+    "animation": 3,
+    "soundtrack": 2,
+    "writer": "Shinya Umemura",
+    "googleApproval": "68%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "Essa Merda Terá Próxima Temporada em 2022 Infelizmente."
+    ],
+    "releaseDates": [
+      {
+        "date": "17/06/2021",
+        "episodes": "12",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "12"
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "id": "knight-s-magic-59",
+  "title": "Knight’s & Magic",
+  "year": 1958,
+  "cover": "assets/imported/knight-s-magic-59.jpg",
+  "banner": "assets/imported/knight-s-magic-59.jpg",
+  "genres": [
+    "Seinen"
+  ],
+  "tags": [],
+  "synopsis": "Videoclipe da música Magic de Machita Chima.",
+  "studio": "Eight Bit",
+  "classification": "+16",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:20:51+00:00"
+  },
+  "links": [
+    {
+      "platform": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/pt-br/knights-magic",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonline.cc",
+      "url": "https://animesonline.cc/anime/knights-magic/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animefire.net",
+      "url": "https://animefire.net/animes/knight-s-magic-todos-os-episodios",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonlinegames.com",
+      "url": "https://animesonlinegames.com/animes/aj/knights-magic",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "anitube.site",
+      "url": "https://www.anitube.site/48576/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "goyabu.org",
+      "url": "https://goyabu.org/animes/knight-s-magic/1/1",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 20,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-2",
+      "number": 2,
+      "type": "regular",
+      "title": "Temporada 2",
+      "totalEpisodes": 29,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-3",
+      "number": 3,
+      "type": "regular",
+      "title": "Temporada 3",
+      "totalEpisodes": 13,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-4",
+      "number": 4,
+      "type": "regular",
+      "title": "Temporada 4",
+      "totalEpisodes": 25,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-5",
+      "number": 5,
+      "type": "regular",
+      "title": "Temporada 5",
+      "totalEpisodes": 25,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-6",
+      "number": 6,
+      "type": "regular",
+      "title": "Temporada 6",
+      "totalEpisodes": 24,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-7",
+      "number": 7,
+      "type": "regular",
+      "title": "Temporada 7",
+      "totalEpisodes": 52,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-8",
+      "number": 8,
+      "type": "regular",
+      "title": "Temporada 8",
+      "totalEpisodes": 13,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-9",
+      "number": 9,
+      "type": "regular",
+      "title": "Temporada 9",
+      "totalEpisodes": 13,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-10",
+      "number": 10,
+      "type": "regular",
+      "title": "Temporada 10",
+      "totalEpisodes": 12,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-11",
+      "number": 11,
+      "type": "regular",
+      "title": "Temporada 11",
+      "totalEpisodes": 1,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "film-1",
+      "number": 12,
+      "type": "film",
+      "title": "Filme 1",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "film-2",
+      "number": 13,
+      "type": "film",
+      "title": "Filme 2",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "film-3",
+      "number": 14,
+      "type": "film",
+      "title": "Filme 3",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "film-4",
+      "number": 15,
+      "type": "film",
+      "title": "Filme 4",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "film-5",
+      "number": 16,
+      "type": "film",
+      "title": "Filme 5",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "film-6",
+      "number": 17,
+      "type": "film",
+      "title": "Filme 6",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "film-7",
+      "number": 18,
+      "type": "film",
+      "title": "Filme 7",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "film-8",
+      "number": 19,
+      "type": "film",
+      "title": "Filme 8",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "film-9",
+      "number": 20,
+      "type": "film",
+      "title": "Filme 9",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "film-10",
+      "number": 21,
+      "type": "film",
+      "title": "Filme 10",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "ova-1",
+      "number": 22,
+      "type": "ova",
+      "title": "OVA 1",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "ova-2",
+      "number": 23,
+      "type": "ova",
+      "title": "OVA 2",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "ova-3",
+      "number": 24,
+      "type": "ova",
+      "title": "OVA 3",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "ova-4",
+      "number": 25,
+      "type": "ova",
+      "title": "OVA 4",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "ova-5",
+      "number": 26,
+      "type": "ova",
+      "title": "OVA 5",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "ova-6",
+      "number": 27,
+      "type": "ova",
+      "title": "OVA 6",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "ova-7",
+      "number": 28,
+      "type": "ova",
+      "title": "OVA 7",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "ova-8",
+      "number": 29,
+      "type": "ova",
+      "title": "OVA 8",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "ova-9",
+      "number": 30,
+      "type": "ova",
+      "title": "OVA 9",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "ova-10",
+      "number": 31,
+      "type": "ova",
+      "title": "OVA 10",
+      "totalEpisodes": null,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 59,
+    "rank": 8,
+    "history": 5,
+    "animation": 4,
+    "soundtrack": 4,
+    "writer": "Takuji Katō",
+    "googleApproval": "66%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "Proxima Temporada em Outubro de 2024."
+    ],
+    "releaseDates": [
+      {
+        "date": "17/10/1994",
+        "episodes": "20",
+        "season": "Temporada 1"
+      },
+      {
+        "date": "10/04/1995",
+        "episodes": "29",
+        "season": "Temporada 2"
+      },
+      {
+        "date": "20/09/1998",
+        "episodes": "13",
+        "season": "Temporada 3"
+      },
+      {
+        "date": "07/10/2012",
+        "episodes": "25",
+        "season": "Temporada 4"
+      },
+      {
+        "date": "06/10/2013",
+        "episodes": "25",
+        "season": "Temporada 5"
+      },
+      {
+        "date": "04/10/2014",
+        "episodes": "24",
+        "season": "Temporada 6"
+      },
+      {
+        "date": "24/09/2016",
+        "episodes": "52",
+        "season": "Temporada 7"
+      },
+      {
+        "date": "02/10/2016",
+        "episodes": "13",
+        "season": "Temporada 8"
+      },
+      {
+        "date": "02/07/2017",
+        "episodes": "13",
+        "season": "Temporada 9"
+      },
+      {
+        "date": "09/01/2025",
+        "episodes": "12",
+        "season": "Temporada 10"
+      },
+      {
+        "date": "01/10/2026",
+        "episodes": "1",
+        "season": "Temporada 11"
+      },
+      {
+        "date": "22/10/1958",
+        "episodes": "N",
+        "season": "Filme 1"
+      },
+      {
+        "date": "16/07/1983",
+        "episodes": "N",
+        "season": "Filme 2"
+      },
+      {
+        "date": "22/08/2009",
+        "episodes": "N",
+        "season": "Filme 3"
+      },
+      {
+        "date": "31/07/2010",
+        "episodes": "N",
+        "season": "Filme 4"
+      },
+      {
+        "date": "07/01/2012",
+        "episodes": "N",
+        "season": "Filme 5"
+      },
+      {
+        "date": "16/01/2016",
+        "episodes": "N",
+        "season": "Filme 6"
+      },
+      {
+        "date": "17/06/2017",
+        "episodes": "N",
+        "season": "Filme 7"
+      },
+      {
+        "date": "01/01/2019",
+        "episodes": "N",
+        "season": "Filme 8"
+      },
+      {
+        "date": "01/05/2025",
+        "episodes": "N",
+        "season": "Filme 9"
+      },
+      {
+        "date": "08/05/2026",
+        "episodes": "N",
+        "season": "Filme 10"
+      },
+      {
+        "date": "28/06/1987",
+        "episodes": "N",
+        "season": "OVA 1"
+      },
+      {
+        "date": "21/09/1992",
+        "episodes": "N",
+        "season": "OVA 2"
+      },
+      {
+        "date": "25/05/1996",
+        "episodes": "N",
+        "season": "OVA 3"
+      },
+      {
+        "date": "19/04/2008",
+        "episodes": "N",
+        "season": "OVA 4"
+      },
+      {
+        "date": "12/09/2008",
+        "episodes": "N",
+        "season": "OVA 5"
+      },
+      {
+        "date": "18/04/2009",
+        "episodes": "N",
+        "season": "OVA 6"
+      },
+      {
+        "date": "11/02/2010",
+        "episodes": "N",
+        "season": "OVA 7"
+      },
+      {
+        "date": "17/04/2010",
+        "episodes": "N",
+        "season": "OVA 8"
+      },
+      {
+        "date": "16/04/2011",
+        "episodes": "N",
+        "season": "OVA 9"
+      },
+      {
+        "date": "01/01/2012",
+        "episodes": "N",
+        "season": "OVA 10"
+      }
+    ],
+    "reportedSeasons": "11",
+    "reportedEpisodes": "227"
+  }
+}

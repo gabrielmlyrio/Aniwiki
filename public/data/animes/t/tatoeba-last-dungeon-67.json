@@ -1,0 +1,117 @@
+{
+  "id": "tatoeba-last-dungeon-67",
+  "title": "Tatoeba Last Dungeon",
+  "year": 2021,
+  "cover": "assets/imported/tatoeba-last-dungeon-67.jpg",
+  "banner": "assets/imported/tatoeba-last-dungeon-67.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "Há muito tempo atrás, os antigos salvadores da humanidade fundaram uma vila como seu refúgio, e seus descendentes supostamente ajudariam a humanidade em tempos de caos extremo. Esta vila, Kunlun, está localizada ao lado da infame \"Última Masmorra\" - um lugar onde residem monstros de força inimaginável e que serve como local de caça para os residentes de Kunlun. Apesar de estar acostumado a derrotar inimigos poderosos desde a infância, Lloyd Belladonna se considera o mais fraco de sua aldeia em termos de magia, força e inteligência. Mesmo assim, para realizar seu desejo de se tornar soldado, ele vai para o Reino de Azami para se matricular em sua academia militar. No entanto, como alguém cuja educação desafia o bom senso, o poder inato de Lloyd pode revelar-se a chave para acabar com as crises que envolvem o reino! Escrito por MAL Rewrite",
+  "studio": "Liden Films",
+  "classification": "+14",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:22:23+00:00"
+  },
+  "links": [
+    {
+      "platform": "animesonline.cc",
+      "url": "https://animesonline.cc/anime/tatoeba-last-dungeon-mae-no-mura-no-shounen-ga-joban-no-machi-de-kurasu-youna-monogatari/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animefire.net",
+      "url": "https://animefire.net/animes/tatoeba-last-dungeon-mae-no-mura-no-shounen-ga-joban-no-machi-de-kurasu-youna-monogatari-dublado-todos-os-episodios",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "veranimesbr.com",
+      "url": "https://veranimesbr.com/animes/todos-os-episodios/tatoeba-last-dungeon-mae-no-mura-no-shounen-dublado",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesbr.biz",
+      "url": "https://animesbr.biz/anime/tatoeba-last-dungeon-mae-no-mura-no-shounen-ga-joban-no-machi-de-kurasu-youna-monogatari/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonehd.xyz",
+      "url": "https://animesonehd.xyz/44433/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 12,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 67,
+    "rank": 11,
+    "history": 4,
+    "animation": 5,
+    "soundtrack": 4,
+    "writer": "Toshio Satō",
+    "googleApproval": "63%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "Proxima Temporada em Setembro de 2022."
+    ],
+    "releaseDates": [
+      {
+        "date": "04/01/2021",
+        "episodes": "12",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "12"
+  }
+}

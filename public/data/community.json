@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "people": [
+    {
+      "id": "92fe22bc-b081-4447-b28a-fd84b2f63063",
+      "name": "Lyrio",
+      "key": "lyrio",
+      "createdAt": "2026-12-14T01:21:12.548Z"
+    }
+  ],
+  "titles": [],
+  "votes": [],
+  "comments": [],
+  "reactions": [
+    {
+      "personId": "92fe22bc-b081-4447-b28a-fd84b2f63063",
+      "titleId": "akashic-records-of-bastard-magic-instructor-69",
+      "type": "heart",
+      "active": true,
+      "updatedAt": "2026-12-14T01:53:21.058Z"
+    },
+    {
+      "personId": "92fe22bc-b081-4447-b28a-fd84b2f63063",
+      "titleId": "akashic-records-of-bastard-magic-instructor-69",
+      "type": "crown",
+      "active": false,
+      "updatedAt": "2026-12-14T01:53:23.986Z"
+    },
+    {
+      "personId": "92fe22bc-b081-4447-b28a-fd84b2f63063",
+      "titleId": "arifureta-shokugyou-de-sekai-saikyou-51",
+      "type": "heart",
+      "active": true,
+      "updatedAt": "2026-12-14T01:40:23.038Z"
+    }
+  ],
+  "ratings": [
+    {
+      "personId": "92fe22bc-b081-4447-b28a-fd84b2f63063",
+      "titleId": "akashic-records-of-bastard-magic-instructor-69",
+      "score": 5,
+      "updatedAt": "2026-12-14T01:53:12.899Z"
+    },
+    {
+      "personId": "92fe22bc-b081-4447-b28a-fd84b2f63063",
+      "titleId": "arifureta-shokugyou-de-sekai-saikyou-51",
+      "score": 5,
+      "updatedAt": "2026-12-14T01:53:17.064Z"
+    }
+  ]
+}

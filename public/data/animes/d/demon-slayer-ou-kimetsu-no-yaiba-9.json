@@ -1,0 +1,117 @@
+{
+  "id": "demon-slayer-ou-kimetsu-no-yaiba-9",
+  "title": "Demon Slayer ou Kimetsu no Yaiba",
+  "year": 2019,
+  "cover": "assets/imported/demon-slayer-ou-kimetsu-no-yaiba-9.jpg",
+  "banner": "assets/imported/demon-slayer-ou-kimetsu-no-yaiba-9.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "Durante o período Taisho no Japão, o jovem Tanjiro volta para casa depois de um dia de trabalho e encontra sua família brutalmente assassinada por um demônio. Para pior a situação, sua irmã mais jovem, Nezuko, foi transformada em uma criatura demoníaca. Agora ele precisará lutar para vingar sua família e recuperar a irmã.",
+  "studio": "Ufotable",
+  "classification": "+16",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:11:04+00:00"
+  },
+  "links": [
+    {
+      "platform": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/pt-br/demon-slayer-kimetsu-no-yaiba",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesgratis.net",
+      "url": "https://animesgratis.net/assistir/kimetsu-no-yaiba-demon-slayer-dublado/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/kimetsu-no-yaiba-online-1/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animespank.com",
+      "url": "https://animespank.com/anime/kimetsu-no-yaiba-yuukaku-hen-2-demon-slayer-2-temporada/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "superseries.live",
+      "url": "https://superseries.live/series/assistir-kimetsu-no-yaiba-online-htr001",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 26,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 9,
+    "rank": 11,
+    "history": 5,
+    "animation": 5,
+    "soundtrack": 5,
+    "writer": "Koyoharu Gotōge",
+    "googleApproval": "84%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "Proxima Temporada Anunciada para Fevereiro de 2022 segundo o Estúdio Ufotable."
+    ],
+    "releaseDates": [
+      {
+        "date": "06/04/2019",
+        "episodes": "26",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "26"
+  }
+}

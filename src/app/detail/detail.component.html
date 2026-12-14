@@ -4,7 +4,11 @@
   @if (anime(); as current) {
   <button type="button" class="back" data-testid="back" (click)="back()">Voltar ao catálogo</button>
   <header class="detail-hero">
-    <div class="detail-cover" [style.background]="placeholderStyle(current.id)" role="img" [attr.aria-label]="'Sem capa cadastrada para ' + current.title">{{ current.letter }}</div>
+    @if (current.cover) {
+      <img class="detail-cover" [src]="current.cover" [alt]="'Capa de ' + current.title">
+    } @else {
+      <div class="detail-cover" [style.background]="placeholderStyle(current.id)" role="img" [attr.aria-label]="'Sem capa cadastrada para ' + current.title">{{ current.letter }}</div>
+    }
     <div>
       @if (current.example) {
         <p class="example-tag">Exemplo fictício</p>
@@ -27,6 +31,19 @@
     </div>
   </header>
 
+  @if (current.imported; as info) {
+    <section class="panel">
+      <h2>Avaliação AniWiki</h2>
+      <p>AniWiki Rank: {{ info.rank ?? 'Não informado' }}</p>
+      <p>História: {{ info.history ?? '—' }} / 5 · Animação: {{ info.animation ?? '—' }} / 5 · Trilha sonora: {{ info.soundtrack ?? '—' }} / 5</p>
+      <p>Escrito por: {{ info.writer || 'Não informado' }} · Google: {{ info.googleApproval || 'Não informado' }}</p>
+      <p>Áudio: {{ info.audio || 'Não informado' }} · Idioma: {{ info.language || 'Não informado' }} · Legenda: {{ info.subtitle || 'Não informado' }}</p>
+      <h3>Lançamentos cadastrados</h3>
+      @for (release of info.releaseDates; track $index) { <p>{{ release.season }} · {{ release.date }} · {{ release.episodes === 'N' ? 'Episódios não informados' : release.episodes + ' episódios' }}</p> }
+      <h3>Atualizações cadastradas</h3>
+      @for (update of info.updates; track $index) { <p>{{ update }}</p> }
+    </section>
+  }
   <section class="panel">
     <h2>Notas</h2>
     <p>Geral: {{ formatScore(current.communityRating.score) }}

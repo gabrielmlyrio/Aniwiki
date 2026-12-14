@@ -86,6 +86,24 @@ export interface Season {
 }
 
 export interface Anime {
+  imported?: {
+    number: number;
+    reportedSeasons: string;
+    reportedEpisodes: string;
+    rank: number | null;
+    history: number | null;
+    animation: number | null;
+    soundtrack: number | null;
+    writer: string | null;
+    googleApproval: string | null;
+    audio: string | null;
+    language: string | null;
+    subtitle: string | null;
+    viewerRatings: number;
+    comments: number;
+    updates: string[];
+    releaseDates: { season: string; date: string; episodes: string }[];
+  };
   id: string;
   title: string;
   originalTitle: string | null;

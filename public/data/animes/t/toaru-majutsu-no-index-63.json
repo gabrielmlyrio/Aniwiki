@@ -1,0 +1,127 @@
+{
+  "id": "toaru-majutsu-no-index-63",
+  "title": "Toaru Majutsu No Index",
+  "year": 2013,
+  "cover": "assets/imported/toaru-majutsu-no-index-63.jpg",
+  "banner": "assets/imported/toaru-majutsu-no-index-63.jpg",
+  "genres": [
+    "Seinen"
+  ],
+  "tags": [],
+  "synopsis": "À medida que as tensões entre o mundo da magia e a Cidade Acadêmica continuam a aumentar, Touma Kamijou e sua mão da negação devem enfrentar tanto o esper quanto o mágico para proteger a vida daqueles ao seu redor. Claro, ele não está sozinho na sua luta; esteja ao seu lado ou fora de vista, aliados e inimigos, antigos e novos, entrarão na briga para ajudá-lo. Toaru Majutsu no Index II continua a história de ação e comédia, à medida que a escala da batalha de Touma e seus aliados cresce cada vez mais. Um conflito está lentamente se formando no horizonte, e a magia e a ciência se cruzarão mais uma vez na guerra que está por vir. Escrito por MAL Rewrite",
+  "studio": "J.C.Staff",
+  "classification": "+18",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:21:37+00:00"
+  },
+  "links": [
+    {
+      "platform": "animefire.net",
+      "url": "https://animefire.net/animes/toaru-majutsu-no-index-todos-os-episodios",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "anitube.site",
+      "url": "https://www.anitube.site/14991/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonlinegames.com",
+      "url": "https://animesonlinegames.com/animes/aj/to-aru-majutsu-no-index-full-hd/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesup.biz",
+      "url": "https://animesup.biz/animes/a-certain-magical-index/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/assistir-to-aru-majutsu-no-index-online/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonline.vip",
+      "url": "https://animesonline.vip/toaru-majutsu-no-index/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 24,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 63,
+    "rank": 11,
+    "history": 4,
+    "animation": 4,
+    "soundtrack": 4,
+    "writer": "Kazuma Kamachi",
+    "googleApproval": "75%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "Proxima Temporada em Janeiro de 2024."
+    ],
+    "releaseDates": [
+      {
+        "date": "12/04/2013",
+        "episodes": "24",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "24"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "black-clover-34",
+  "title": "Black Clover",
+  "year": 2015,
+  "cover": "assets/imported/black-clover-34.jpg",
+  "banner": "assets/imported/black-clover-34.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "Num mundo onde todos possuem poderes mágicos, Asta nasceu sem possuí-los. Em contrapartida, Yuno nasceu como um prodígio com poder mágico imenso e com o talento para controlá-lo. A história acompanha os dois garotos que competem entre si para se tornar o Rei Mago, o cavaleiro mágico mais forte do reino de Clover.",
+  "studio": "Pierrot",
+  "classification": "+14",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:15:56+00:00"
+  },
+  "links": [
+    {
+      "platform": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/pt-br/black-clover",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/black-clover-online-5/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animescomix.com",
+      "url": "https://www.animescomix.com/anime/2434/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonlinen.com",
+      "url": "https://animesonlinen.com/legendados/2147483647050505",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonline.cc",
+      "url": "https://animesonline.cc/episodio/black-clover-episodio-141/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 170,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 34,
+    "rank": 11,
+    "history": 5,
+    "animation": 5,
+    "soundtrack": 4,
+    "writer": "Yūki Tabata",
+    "googleApproval": "81%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "2ª temporada de Black Clover Confirmada e Sairá em Produção em Agosto de 2022."
+    ],
+    "releaseDates": [
+      {
+        "date": "16/02/2015",
+        "episodes": "170",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "170"
+  }
+}

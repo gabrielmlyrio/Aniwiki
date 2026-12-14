@@ -1,0 +1,142 @@
+{
+  "id": "tsukimichi-moonlit-fantasy-54",
+  "title": "TSUKIMICHI -Moonlit Fantasy-",
+  "year": 2021,
+  "cover": "assets/imported/tsukimichi-moonlit-fantasy-54.jpg",
+  "banner": "assets/imported/tsukimichi-moonlit-fantasy-54.jpg",
+  "genres": [
+    "Seinen"
+  ],
+  "tags": [],
+  "synopsis": "Como parte de um misterioso contrato firmado entre uma deusa e seus pais anos atrás, Makoto Misumi é enviado a outro mundo para conhecer a deusa e se tornar o herói. No entanto, a divindade considera Makoto \"horrível\", recusando-se até mesmo a colocar os olhos nele e revoga seu título de herói. Dando-lhe desdenhosamente a capacidade de compreender todas as línguas, exceto a linguagem humana como compensação, a deusa leva Makoto para os confins do deserto, longe da civilização humana. Devido à disparidade entre a Terra e este novo mundo, as capacidades físicas e mágicas inerentes de Makoto despertam, tornando-o extremamente poderoso. Ele conhece vários demi-humanos e seres míticos que acabam todos cativados por suas características e se juntam a Makoto na construção de uma nova comunidade onde todos eles possam coexistir pacificamente. No entanto, apesar deste sucesso, Makoto ainda anseia por conhecer outros seres humanos. Num mundo onde a própria deusa o proibiu de interagir com a sua espécie, cabe a Makoto e aos seus companheiros realizar o seu desejo – e talvez reformar a sociedade ao longo do caminho. Escrito por MAL Rewrite",
+  "studio": "C2C",
+  "classification": "+16",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:19:52+00:00"
+  },
+  "links": [
+    {
+      "platform": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/pt-br/tsukimichi-moonlit-fantasy-",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animefire.net",
+      "url": "https://animefire.net/animes/tsuki-ga-michibiku-isekai-douchuu-todos-os-episodios",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesbr.biz",
+      "url": "https://animesbr.biz/anime/tsuki-ga-michibiku-isekai-douchuu/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonline.org",
+      "url": "https://animesonline.org/animes/tsuki-ga-michibiku-isekai-douchuu/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonehd.xyz",
+      "url": "https://animesonehd.xyz/51104/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/tsuki-ga-michibiku-isekai-douchuu-online/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 12,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    },
+    {
+      "id": "regular-2",
+      "number": 2,
+      "type": "regular",
+      "title": "Temporada 2",
+      "totalEpisodes": 25,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 54,
+    "rank": 11,
+    "history": 5,
+    "animation": 5,
+    "soundtrack": 3,
+    "writer": "Kei Azumi",
+    "googleApproval": "77%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "Temporada Confirmada para Final de 2022 ou Inicio de 2023."
+    ],
+    "releaseDates": [
+      {
+        "date": "07/07/2021",
+        "episodes": "12",
+        "season": "Temporada 1"
+      },
+      {
+        "date": "08/01/2024",
+        "episodes": "25",
+        "season": "Temporada 2"
+      }
+    ],
+    "reportedSeasons": "2",
+    "reportedEpisodes": "37"
+  }
+}

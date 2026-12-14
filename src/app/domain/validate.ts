@@ -274,6 +274,7 @@ export function parseAnime(value: unknown, path = 'anime'): { anime: Anime | nul
   }
 
   const anime: Anime = {
+    ...(isRecord(value['imported']) ? { imported: value['imported'] as unknown as Anime['imported'] } : {}),
     id: value['id'] as string,
     title: (value['title'] as string).trim(),
     originalTitle: typeof value['originalTitle'] === 'string' ? value['originalTitle'] : null,

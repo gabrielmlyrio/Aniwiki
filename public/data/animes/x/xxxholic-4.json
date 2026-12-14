@@ -1,0 +1,107 @@
+{
+  "id": "xxxholic-4",
+  "title": "xxxHolic",
+  "year": 2006,
+  "cover": "assets/imported/xxxholic-4.jpg",
+  "banner": "assets/imported/xxxholic-4.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "Watanuki Kimihiro, é um jovem estudante que tem o dom de ver e atrair fantasmas e espíritos ayakashi. Um dia, ao ser atacado por uma ayakashi, acaba entrando em uma loja. A dona do lugar é Ichihara Yuuko, uma mulher que diz que o fato dele ter entrado lá não foi coincidência.",
+  "studio": "Production I.G",
+  "classification": "+16",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:10:03+00:00"
+  },
+  "links": [
+    {
+      "platform": "animesonline.vip",
+      "url": "https://animesonline.vip/xxxholic/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animefire.net",
+      "url": "https://animefire.net/animes/xxxholic-todos-os-episodios",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "meusanimes.net",
+      "url": "https://meusanimes.net/todos-os-episodios/xxxholic",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "meusanimes.org",
+      "url": "https://meusanimes.org/animes/xxxholic-kei",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 37,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 4,
+    "rank": 6,
+    "history": 4,
+    "animation": 4,
+    "soundtrack": 4,
+    "writer": "Clamp",
+    "googleApproval": "82%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "SEM ATUALIZAÇÃO"
+    ],
+    "releaseDates": [
+      {
+        "date": "06/04/2006",
+        "episodes": "37",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "37"
+  }
+}

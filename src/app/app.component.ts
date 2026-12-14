@@ -9,6 +9,7 @@ import { pickContinue } from './domain/progress';
 import { CatalogService } from './core/catalog.service';
 import { CatalogController } from './core/catalog-controller';
 import { ViewState } from './core/view-state';
+import { CommunityService } from './community/community.service';
 
 @Component({
   selector: 'app-root',
@@ -16,6 +17,9 @@ import { ViewState } from './core/view-state';
   templateUrl: './app.component.html',
 })
 export class AppComponent {
+  protected readonly community = inject(CommunityService);
+  protected readonly hubMode = computed(() => !this.url().startsWith('/legacy') && !this.url().startsWith('/anime/'));
+  protected readonly hubPath = computed(() => this.url().split('?')[0]);
   private readonly router = inject(Router);
   private readonly catalog = inject(CatalogService);
   private readonly controller = inject(CatalogController);
@@ -53,6 +57,8 @@ export class AppComponent {
     this.sidebarOpen.set(false);
   }
 
+  protected focusCatalog() { document.getElementById('catalogo')?.focus(); }
+
   protected shortcut() {
     this.view.restore = false;
     this.sidebarOpen.set(false);
@@ -61,7 +67,7 @@ export class AppComponent {
   protected onSearch(event: Event) {
     const query = (event.target as HTMLInputElement).value;
     this.view.restore = false;
-    void this.router.navigate(['/'], {
+    void this.router.navigate(['/legacy'], {
       queryParams: filtersToParams({ ...this.filters(), query }),
       replaceUrl: true,
     });
@@ -73,17 +79,17 @@ export class AppComponent {
     }
     this.sidebarOpen.set(false);
     const path = this.router.parseUrl(this.router.url).root.children['primary']?.segments.map(segment => segment.path).join('/') ?? '';
-    if (path === '' && this.controller.jump(letter)) {
+    if (path === 'legacy' && this.controller.jump(letter)) {
       return;
     }
     this.view.restore = false;
     this.controller.pending.set(letter);
-    void this.router.navigate(['/'], { queryParams: filtersToParams(this.filters()) });
+    void this.router.navigate(['/legacy'], { queryParams: filtersToParams(this.filters()) });
   }
 
   protected linkActive(kind: 'home' | 'favorites' | 'watching'): boolean {
     const path = this.router.parseUrl(this.url()).root.children['primary']?.segments.map(segment => segment.path).join('/') ?? '';
-    if (path !== '') {
+    if (path !== 'legacy') {
       return false;
     }
     const filters = this.filters();

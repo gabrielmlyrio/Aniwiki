@@ -1,0 +1,117 @@
+{
+  "id": "cowboy-bebop-5",
+  "title": "Cowboy Bebop",
+  "year": 1998,
+  "cover": "assets/imported/cowboy-bebop-5.jpg",
+  "banner": "assets/imported/cowboy-bebop-5.jpg",
+  "genres": [
+    "Seinen"
+  ],
+  "tags": [],
+  "synopsis": "Em Cowboy Bebop, estamos no ano de 2071. A humanidade se espalhou pelos planetas do Sistema Solar graças aos “gates”, vias expressas espaciais que interligam o Sistema Solar. Abusando da tecnologia, os criminosos também ficaram bem mais perigosos.",
+  "studio": "Sunrise",
+  "classification": "+16",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:10:16+00:00"
+  },
+  "links": [
+    {
+      "platform": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/pt-br/cowboy-bebop",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonline.org",
+      "url": "https://animesonline.org/animes/cowboy-bebop-dublado/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "xpanimes.com",
+      "url": "https://xpanimes.com/assistir-cowboy-bebop/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesup.biz",
+      "url": "https://animesup.biz/animes/cowboy-bebop-dublado/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animeonline.site",
+      "url": "https://animeonline.site/anime/cowboy-bebop",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 26,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 5,
+    "rank": 8,
+    "history": 5,
+    "animation": 4,
+    "soundtrack": 4,
+    "writer": "Keiko Nobumot",
+    "googleApproval": "74%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "SEM ATUALIZAÇÃO"
+    ],
+    "releaseDates": [
+      {
+        "date": "03/04/1998",
+        "episodes": "26",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "26"
+  }
+}

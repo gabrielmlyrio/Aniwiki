@@ -66,6 +66,9 @@ export function countLabel(count: number): string {
 
 export function cardFacts(anime: CatalogAnime): string {
   const year = anime.year == null ? 'Ano não informado' : String(anime.year);
+  if (anime.imported) {
+    return `${year} · ${anime.imported.reportedEpisodes} episódios · ${anime.imported.reportedSeasons} temporada(s)`;
+  }
   if (anime.regularSeasonCount === 0 && anime.extraFormats.length > 0) {
     return `${year} · ${anime.extraFormats.join(' · ')}`;
   }

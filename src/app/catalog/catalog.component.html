@@ -9,7 +9,9 @@
   @if (state().message) {
     <p class="state">{{ state().message }}</p>
   }
-  @if (showBanner()) {
+  @if (importedLibrary()) {
+    <header class="library-header"><p class="kicker">MADE BY LYRIO</p><h1>Sua biblioteca de animes<span>.</span></h1><p>Histórias, avaliações e onde assistir. Tudo em um só lugar.</p></header>
+  } @else if (showBanner()) {
     <section class="banner">
       <p class="kicker">Destaque da biblioteca</p>
       @if (featured(); as picked) {
@@ -33,28 +35,14 @@
   }
 
   <div class="filters">
-    <div class="filter-row">
-      <label>Ano
-        <input data-testid="year-min" type="number" inputmode="numeric" placeholder="mín" [value]="filters().yearMin ?? ''" (input)="onNumber('yearMin', $event)">
-        <input data-testid="year-max" type="number" inputmode="numeric" placeholder="máx" [value]="filters().yearMax ?? ''" (input)="onNumber('yearMax', $event)">
-      </label>
-      <label>Episódios
-        <input data-testid="episode-min" type="number" min="0" placeholder="mín" [value]="filters().episodeMin ?? ''" (input)="onNumber('episodeMin', $event)">
-        <input data-testid="episode-max" type="number" min="0" placeholder="máx" [value]="filters().episodeMax ?? ''" (input)="onNumber('episodeMax', $event)">
-      </label>
-      <label>Temporadas
-        <input data-testid="season-min" type="number" min="0" placeholder="mín" [value]="filters().seasonMin ?? ''" (input)="onNumber('seasonMin', $event)">
-        <input data-testid="season-max" type="number" min="0" placeholder="máx" [value]="filters().seasonMax ?? ''" (input)="onNumber('seasonMax', $event)">
-      </label>
-      <label>Nota geral
-        <input data-testid="rating-min" type="number" min="0" max="10" step="0.1" placeholder="mín" [value]="filters().ratingMin ?? ''" (input)="onNumber('ratingMin', $event)">
-        <input data-testid="rating-max" type="number" min="0" max="10" step="0.1" placeholder="máx" [value]="filters().ratingMax ?? ''" (input)="onNumber('ratingMax', $event)">
-      </label>
-      <label>Nota pessoal
-        <input type="number" min="0" max="10" step="0.1" placeholder="mín" [value]="filters().personalRatingMin ?? ''" (input)="onNumber('personalRatingMin', $event)">
-        <input type="number" min="0" max="10" step="0.1" placeholder="máx" [value]="filters().personalRatingMax ?? ''" (input)="onNumber('personalRatingMax', $event)">
-      </label>
-      <label>Ordenar
+    <div class="filter-toolbar">
+      <button type="button" class="filter-toggle" data-testid="toggle-filters" [attr.aria-expanded]="filtersOpen()" aria-controls="filter-panel" (click)="filtersOpen.set(!filtersOpen())">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 17h16M9 4v6M15 14v6" /></svg>
+        Filtros @if (activeChips().length) { <span class="filter-count">{{ activeChips().length }}</span> }
+        <span aria-hidden="true">{{ filtersOpen() ? '−' : '+' }}</span>
+      </button>
+      <p class="result-count" data-testid="result-count" aria-live="polite">{{ countLabel(filtered().length) }}</p>
+      <div class="sort-control">      <label>Ordenar
         <select data-testid="sort" [value]="filters().sort" (change)="onSort($event)">
           <option value="az">Nome A–Z</option>
           <option value="za">Nome Z–A</option>
@@ -65,65 +53,67 @@
           <option value="seasons">Temporadas</option>
           <option value="updated">Atualização</option>
         </select>
-      </label>
+      </label></div>
     </div>
-    <div class="shortcuts" aria-label="Atalhos de episódios">
-      @for (shortcut of episodeShortcuts; track shortcut.label) {
-        <button type="button" (click)="setEpisodes(shortcut.min, shortcut.max)">{{ shortcut.label }} ep.</button>
-      }
-      @for (shortcut of seasonShortcuts; track shortcut.label) {
-        <button type="button" (click)="setSeasons(shortcut.min, shortcut.max)">{{ shortcut.label }} temp.</button>
-      }
-      <button type="button" [attr.aria-pressed]="filters().favorite" (click)="toggleFavorite()">Favoritos</button>
+    @if (activeChips().length) {
+      <div class="active-filters" aria-label="Filtros ativos">
+        @for (chip of activeChips(); track chip.label) {
+          <button type="button" class="active-chip" (click)="removeChip(chip.patch)" [attr.aria-label]="'Remover filtro ' + chip.label">{{ chip.label }} <span aria-hidden="true">×</span></button>
+        }
+        <button type="button" class="clear-filters" data-testid="clear-filters" (click)="clear()">Limpar tudo</button>
+      </div>
+    }
+    <div id="filter-panel" class="filter-panel" [hidden]="!filtersOpen()">
+      <div class="filter-panel-heading"><div><h2>Refinar catálogo</h2><p>Combine as opções para encontrar o que assistir.</p></div><button type="button" class="ghost" (click)="filtersOpen.set(false)">Concluir</button></div>
+    <div class="filter-row">
+<details class="filter-group"><summary>Ano</summary><div class="filter-group-body"><div class="range-inputs"><label>De <input data-testid="year-min" type="number" inputmode="numeric" placeholder="mín" [value]="filters().yearMin ?? ''" (input)="onNumber('yearMin', $event)"></label><span aria-hidden="true">—</span><label>Até <input data-testid="year-max" type="number" inputmode="numeric" placeholder="máx" [value]="filters().yearMax ?? ''" (input)="onNumber('yearMax', $event)"></label></div></div></details>
+<details class="filter-group"><summary>Episódios</summary><div class="filter-group-body"><div class="range-inputs"><label>De <input data-testid="episode-min" type="number" min="0" placeholder="mín" [value]="filters().episodeMin ?? ''" (input)="onNumber('episodeMin', $event)"></label><span aria-hidden="true">—</span><label>Até <input data-testid="episode-max" type="number" min="0" placeholder="máx" [value]="filters().episodeMax ?? ''" (input)="onNumber('episodeMax', $event)"></label></div><div class="shortcuts">@for (shortcut of episodeShortcuts; track shortcut.label) { <button type="button" [attr.aria-pressed]="filters().episodeMin === shortcut.min && filters().episodeMax === shortcut.max" (click)="setEpisodes(shortcut.min, shortcut.max)">{{ shortcut.label }} ep.</button> }</div></div></details>
+<details class="filter-group"><summary>Temporadas</summary><div class="filter-group-body"><div class="range-inputs"><label>De <input data-testid="season-min" type="number" min="0" placeholder="mín" [value]="filters().seasonMin ?? ''" (input)="onNumber('seasonMin', $event)"></label><span aria-hidden="true">—</span><label>Até <input data-testid="season-max" type="number" min="0" placeholder="máx" [value]="filters().seasonMax ?? ''" (input)="onNumber('seasonMax', $event)"></label></div><div class="shortcuts">@for (shortcut of seasonShortcuts; track shortcut.label) { <button type="button" [attr.aria-pressed]="filters().seasonMin === shortcut.min && filters().seasonMax === shortcut.max" (click)="setSeasons(shortcut.min, shortcut.max)">{{ shortcut.label }} temp.</button> }</div></div></details>
+<details class="filter-group"><summary>Nota geral</summary><div class="filter-group-body"><div class="range-inputs"><label>De <input data-testid="rating-min" type="number" min="0" max="10" step="0.1" placeholder="mín" [value]="filters().ratingMin ?? ''" (input)="onNumber('ratingMin', $event)"></label><span aria-hidden="true">—</span><label>Até <input data-testid="rating-max" type="number" min="0" max="10" step="0.1" placeholder="máx" [value]="filters().ratingMax ?? ''" (input)="onNumber('ratingMax', $event)"></label></div></div></details>
+<details class="filter-group"><summary>Nota pessoal</summary><div class="filter-group-body"><div class="range-inputs"><label>De <input type="number" min="0" max="10" step="0.1" placeholder="mín" [value]="filters().personalRatingMin ?? ''" (input)="onNumber('personalRatingMin', $event)"></label><span aria-hidden="true">—</span><label>Até <input type="number" min="0" max="10" step="0.1" placeholder="máx" [value]="filters().personalRatingMax ?? ''" (input)="onNumber('personalRatingMax', $event)"></label></div></div></details>
+
     </div>
+    <label class="favorite-filter"><input type="checkbox" [checked]="filters().favorite" (change)="toggleFavorite()"> Apenas favoritos</label>
     @if (genreOptions().length) {
-      <div class="checks">
-        <span>Gêneros</span>
+      <details class="filter-group"><summary>Gêneros</summary><div class="checks filter-group-body">
         @for (genre of genreOptions(); track genre) {
           <label><input type="checkbox" [checked]="filters().genres.includes(genre)" (change)="toggleGenre(genre)"> {{ genre }}</label>
         }
-      </div>
+      </div></details>
     }
     @if (tagOptions().length) {
-      <div class="checks">
-        <span>Tags</span>
+      <details class="filter-group"><summary>Tags</summary><div class="checks filter-group-body">
         @for (tag of tagOptions(); track tag) {
           <label><input type="checkbox" [checked]="filters().tags.includes(tag)" (change)="toggleTag(tag)"> {{ tag }}</label>
         }
-      </div>
+      </div></details>
     }
-    <div class="checks">
-      <span>Status</span>
+    <details class="filter-group"><summary>Status</summary><div class="checks filter-group-body">
       @for (status of statusOptions; track status) {
         <label><input type="checkbox" [checked]="filters().personalStatuses.includes(status)" (change)="toggleStatus(status)"> {{ statusLabel(status) }}</label>
       }
-    </div>
+    </div></details>
     @if (platformOptions().length) {
-      <div class="checks">
-        <span>Plataforma</span>
+      <details class="filter-group"><summary>Plataforma</summary><div class="checks filter-group-body">
         @for (platform of platformOptions(); track platform) {
           <label><input type="checkbox" [checked]="filters().platforms.includes(platform)" (change)="togglePlatform(platform)"> {{ platform }}</label>
         }
-      </div>
+      </div></details>
     }
     @if (studioOptions().length) {
-      <div class="checks">
-        <span>Estúdio</span>
+      <details class="filter-group"><summary>Estúdio</summary><div class="checks filter-group-body">
         @for (studio of studioOptions(); track studio) {
           <label><input type="checkbox" [checked]="filters().studios.includes(studio)" (change)="toggleStudio(studio)"> {{ studio }}</label>
         }
-      </div>
+      </div></details>
     }
     @if (state().settings.collections.length) {
-      <div class="shortcuts">
+      <details class="filter-group"><summary>Coleções</summary><div class="shortcuts filter-group-body">
         @for (collection of state().settings.collections; track collection.id) {
           <button type="button" [attr.data-testid]="'collection-' + collection.id" (click)="applyCollection(collection)">{{ collection.name }}</button>
         }
-      </div>
+      </div></details>
     }
-    <div class="filter-foot">
-      <p data-testid="result-count">{{ countLabel(filtered().length) }}</p>
-      <button type="button" data-testid="clear-filters" (click)="clear()">Limpar filtros</button>
     </div>
     @if (invalid().length) {
       <p class="validation" data-testid="validation">{{ invalid().join(', ') }}: o mínimo não pode ser maior que o máximo. Esse intervalo foi ignorado.</p>
@@ -139,7 +129,7 @@
     @for (group of groups(); track group.letter) {
       <section class="letter-block" [id]="sectionId(group.letter)" [attr.data-letter-heading]="group.letter">
         <h2 class="letter-heading">{{ group.letter }}</h2>
-        <div class="grid">
+        <div class="grid" [class.library-list]="importedLibrary()">
           @for (anime of group.items; track anime.id) {
             <app-anime-card [anime]="anime" (open)="open($event)" />
           }
@@ -147,7 +137,7 @@
       </section>
     }
   } @else {
-    <div class="grid">
+    <div class="grid" [class.library-list]="importedLibrary()">
       @for (anime of visible(); track anime.id) {
         <app-anime-card [anime]="anime" (open)="open($event)" />
       }

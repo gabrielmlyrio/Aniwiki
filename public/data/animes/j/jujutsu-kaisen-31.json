@@ -1,0 +1,127 @@
+{
+  "id": "jujutsu-kaisen-31",
+  "title": "Jujutsu Kaisen",
+  "year": 2017,
+  "cover": "assets/imported/jujutsu-kaisen-31.jpg",
+  "banner": "assets/imported/jujutsu-kaisen-31.jpg",
+  "genres": [
+    "Shounen"
+  ],
+  "tags": [],
+  "synopsis": "Apesar do estudante colegial Yuuji Itadori ter grande força física, ele se inscreve no Clube de Ocultismo. Certo dia, eles encontram um “objeto amaldiçoado” e retiram o selo, atraindo criaturas chamadas de “maldições”.",
+  "studio": "MAPPA",
+  "classification": "+16",
+  "releaseStatus": "unknown",
+  "communityRating": {
+    "score": null,
+    "source": null,
+    "updatedAt": null
+  },
+  "personal": {
+    "status": "planned",
+    "favorite": false,
+    "rating": null,
+    "notes": "Importado da biblioteca local. Status de acompanhamento não informado na origem.",
+    "updatedAt": "2026-05-31T05:15:20+00:00"
+  },
+  "links": [
+    {
+      "platform": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/pt-br/jujutsu-kaisen",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesonlinen.com",
+      "url": "https://animesonlinen.com/legendados/23314748364733",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animefire.net",
+      "url": "https://animefire.net/animes/jujutsu-kaisen-tv-todos-os-episodios",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "veranimesbr.com",
+      "url": "https://veranimesbr.com/episodio/3224",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "subanimes.biz",
+      "url": "https://subanimes.biz/anime/jujutsu-kaisen-fhd5/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    },
+    {
+      "platform": "animesrubro.net",
+      "url": "https://animesrubro.net/episodio/39093/",
+      "language": "Japones",
+      "dubbed": true,
+      "subtitled": true,
+      "quality": null,
+      "accessType": null,
+      "preferred": false
+    }
+  ],
+  "seasons": [
+    {
+      "id": "regular-1",
+      "number": 1,
+      "type": "regular",
+      "title": "Temporada 1",
+      "totalEpisodes": 24,
+      "watchedEpisodeNumbers": [],
+      "links": [],
+      "episodes": []
+    }
+  ],
+  "imported": {
+    "number": 31,
+    "rank": 11,
+    "history": 5,
+    "animation": 5,
+    "soundtrack": 4,
+    "writer": "Gege Akutami",
+    "googleApproval": "87%",
+    "audio": "Original + Dublado",
+    "language": "Japones",
+    "subtitle": "Portugues (BR)",
+    "viewerRatings": 0,
+    "comments": 0,
+    "updates": [
+      "2ª temporada de Jujutsu Kaisen chegará em 2023, o estúdio MAPPA, responsável pela produção da primeira temporada do anime, realizou um evento voltado para o público das animações japonesas neste último sábado (12) e fez um grande anúncio para os fãs de Jujutsu Kaisen sobre o retorno da produção já para o ano de 2023."
+    ],
+    "releaseDates": [
+      {
+        "date": "28/04/2017",
+        "episodes": "24",
+        "season": "Temporada 1"
+      }
+    ],
+    "reportedSeasons": "1",
+    "reportedEpisodes": "24"
+  }
+}
